@@ -1,0 +1,16 @@
+# Never send secrets or local build output into the image
+.env
+.env.*
+!.env.example
+node_modules
+.next
+.next-e2e
+.supabase-test
+test-results
+playwright-report
+coverage
+ml/.venv
+ml/data
+**/__pycache__
+.git
+*.log

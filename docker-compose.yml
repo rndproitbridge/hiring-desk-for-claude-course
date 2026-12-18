@@ -1,0 +1,24 @@
+# Runs the HireDesk app in Docker against the hosted Supabase project named in .env.
+#   docker compose up --build -d     build and start, then open http://localhost:3000
+#   docker compose logs -f app       watch the server
+#   docker compose down              stop it
+# Docker Compose reads .env in this folder to fill in the ${...} values below.
+services:
+  app:
+    build:
+      context: .
+      args:
+        NEXT_PUBLIC_SUPABASE_URL: ${NEXT_PUBLIC_SUPABASE_URL:?Set NEXT_PUBLIC_SUPABASE_URL in .env}
+        NEXT_PUBLIC_SUPABASE_PUBLISHABLE_KEY: ${NEXT_PUBLIC_SUPABASE_PUBLISHABLE_KEY:?Set NEXT_PUBLIC_SUPABASE_PUBLISHABLE_KEY in .env}
+    image: hiredesk:latest
+    ports:
+      - "${HIREDESK_PORT:-3000}:3000"
+    # Only what the server needs. SUPABASE_SECRET_KEY is for scripts on your computer and is never passed in.
+    environment:
+      NEXT_PUBLIC_SUPABASE_URL: ${NEXT_PUBLIC_SUPABASE_URL}
+      NEXT_PUBLIC_SUPABASE_PUBLISHABLE_KEY: ${NEXT_PUBLIC_SUPABASE_PUBLISHABLE_KEY}
+      AGENT_ACCOUNT_SECRET: ${AGENT_ACCOUNT_SECRET:?Set AGENT_ACCOUNT_SECRET in .env}
+      ANTHROPIC_API_KEY: ${ANTHROPIC_API_KEY:-}
+      ANTHROPIC_MODEL: ${ANTHROPIC_MODEL:-claude-opus-5-5}
+      HIREDESK_FAKE_AGENTS: ${HIREDESK_FAKE_AGENTS:-}
+    restart: unless-stopped

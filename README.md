@@ -2,24 +2,50 @@
 
 An AI HR assistant for small companies. It writes the job post, screens CVs, runs a short text interview, drafts the offer and helps the new joiner settle in. A person makes every decision.
 
-Runs on your own computer. All people, CVs and companies in it are made up.
+The app's data lives in a hosted Supabase project. All people, CVs and companies in it are made up.
 
 ## Set up
 
-You need [Node 24](https://nodejs.org), [Docker Desktop](https://www.docker.com/products/docker-desktop/) (running), and a Claude API key with a monthly limit. Python 3.11 or newer is only for the ML part.
+You need [Node 24](https://nodejs.org), a Claude API key with a monthly limit, and a Supabase project. [Docker Desktop](https://www.docker.com/products/docker-desktop/) is for running the app in a container and for the test database. Python 3.11 or newer is only for the ML part.
+
+### 1. The Supabase project
+
+1. Create a project at [supabase.com](https://supabase.com). Use a project of its own: HireDesk's sign-ups would mix with another app's users.
+2. Apply the 3 files in `supabase/migrations/` in order (SQL editor, or `supabase db push` after `supabase link`).
+3. In **Authentication, Sign In / Providers, Email**, turn **Confirm email** off. Candidates make their account when they apply, and must be signed in straight away.
+4. Copy `.env.example` to `.env` and fill in, from **Project Settings, API Keys**:
+   - `NEXT_PUBLIC_SUPABASE_URL` and `NEXT_PUBLIC_SUPABASE_PUBLISHABLE_KEY`
+   - `SUPABASE_SECRET_KEY` (the secret key; only `npm run seed` and the ML scripts use it, never the app)
+   - `AGENT_ACCOUNT_SECRET`: any long random text
+   - `ANTHROPIC_API_KEY`
+
+### 2. The app
 
 ```
 npm install
-npm run db:start          # the app's database. The first time downloads a lot
-npm run db:test:start     # a separate database for tests
-npm run env:local         # writes the database keys to .env
-npm run db:reset          # creates the tables and loads the demo data
+npm run seed              # loads the demo companies, jobs and applicants into the project
 npm run dev               # http://localhost:3000
 ```
 
-Put your Claude key in `.env` as `ANTHROPIC_API_KEY`, then restart `npm run dev`. Open <http://localhost:3000/setup> to see what is ready and what is missing.
+Open <http://localhost:3000/setup> to see what is ready and what is missing.
 
 Never commit `.env` or paste a key into a chat.
+
+### Run it in Docker instead
+
+With `.env` filled in:
+
+```
+docker compose up --build -d   # http://localhost:3000
+docker compose logs -f app     # watch the server
+docker compose down            # stop it
+```
+
+The image holds only the app. It talks to the Supabase project in `.env`. The Supabase URL and publishable key are built into the image, so rebuild (`--build`) after changing them. The Claude key and agent secret are passed in when the container starts and are never stored in the image; the Supabase secret key is not passed in at all. Set `HIREDESK_PORT=3100` in `.env` if port 3000 is taken.
+
+### A local database instead (offline)
+
+`npm run db:start`, then `npm run env:local` and `npm run db:reset`. `env:local` leaves `.env` alone while it points at a hosted project, so clear `NEXT_PUBLIC_SUPABASE_URL` first.
 
 ## Try it
 

@@ -1,6 +1,6 @@
 # HireDesk
 
-AI-assisted hiring micro-SaaS, on localhost. Read `docs/product-spec.md`, `docs/hiring-rules.md`, `docs/data-model.md` and `docs/process-view.md` before any task. The docs decide; if code and docs disagree, say so.
+AI-assisted hiring micro-SaaS. The app database is a hosted Supabase project; tests use a local one. Read `docs/product-spec.md`, `docs/hiring-rules.md`, `docs/data-model.md` and `docs/process-view.md` before any task. The docs decide; if code and docs disagree, say so.
 
 @AGENTS.md
 
@@ -19,10 +19,10 @@ AI-assisted hiring micro-SaaS, on localhost. Read `docs/product-spec.md`, `docs/
 ## Commands
 
 ```
-npm run db:start        app database in Docker (Studio: http://localhost:54323)
-npm run db:test:start   separate test database
-npm run db:reset        rebuild the app database and load demo data
+npm run db:test:start   separate test database, local in Docker
+npm run seed            load demo data into the app's hosted Supabase project (.env)
 npm run dev             http://localhost:3000
+docker compose up --build -d   the app in a container, using the hosted project
 npm test                logic + database tests
 npm run test:e2e        browser tests
 npm run check           types + lint + tests
