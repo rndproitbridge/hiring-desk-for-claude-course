@@ -1,0 +1,92 @@
+{
+  "pairs": 600,
+  "shortlisted": 292,
+  "groups": {
+    "A": 370,
+    "B": 230
+  },
+  "fair_line": 0.8,
+  "methods": [
+    {
+      "name": "HR panel",
+      "pairs": 600,
+      "precision": 1.0,
+      "recall": 1.0,
+      "agreement": 1.0,
+      "shortlist_rate": {
+        "A": 0.4783783783783784,
+        "B": 0.5
+      },
+      "ratio": 1.0451977401129944,
+      "ratio_low": 0.8821236434635334,
+      "ratio_high": 1.2352917253669518,
+      "found": {
+        "A": 1.0,
+        "B": 1.0
+      }
+    },
+    {
+      "name": "Keyword rule",
+      "pairs": 600,
+      "precision": 0.7431506849315068,
+      "recall": 0.7431506849315068,
+      "agreement": 0.75,
+      "shortlist_rate": {
+        "A": 0.6054054054054054,
+        "B": 0.2956521739130435
+      },
+      "ratio": 0.48835403726708076,
+      "ratio_low": 0.3862506777050605,
+      "ratio_high": 0.5976832742817784,
+      "found": {
+        "A": 0.9152542372881356,
+        "B": 0.4782608695652174
+      }
+    },
+    {
+      "name": "ML model",
+      "pairs": 600,
+      "precision": 0.8664383561643836,
+      "recall": 0.8664383561643836,
+      "agreement": 0.87,
+      "shortlist_rate": {
+        "A": 0.4945945945945946,
+        "B": 0.47391304347826085
+      },
+      "ratio": 0.9581848420052269,
+      "ratio_low": 0.8033015259034152,
+      "ratio_high": 1.1291319052027318,
+      "found": {
+        "A": 0.8813559322033898,
+        "B": 0.8434782608695652
+      }
+    }
+  ],
+  "recall_at_baseline_precision": 0.9726027397260274,
+  "average_precision": {
+    "Keyword rule": 0.803788008421775,
+    "ML model": 0.9426279419707981
+  },
+  "weights": [
+    {
+      "name": "Job words found in the CV",
+      "weight": 0.20728907587317788
+    },
+    {
+      "name": "Similar to the job post",
+      "weight": -0.1285406090960657
+    },
+    {
+      "name": "Similar to CVs HR shortlisted for this job",
+      "weight": 4.162003118372975
+    },
+    {
+      "name": "Years of experience",
+      "weight": 1.0314664494838612
+    }
+  ],
+  "ship": {
+    "beats_baseline": true,
+    "passes_bias_check": true
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "store": {
+    "title": "Store Manager",
+    "jd": "FreshMart is looking for a manager for our Kothrud store.\n\nWhat you will do\n- Open and close the store and look after its daily cash\n- Keep shelves full and stock loss low\n- Plan rosters for a team of 12 and help them grow\n- Settle customer complaints quickly and fairly\n\nWhat matters to us\nYou have run a store, or a similar busy place such as a hotel desk, restaurant or warehouse shift. You are comfortable with numbers and with people.\n\nWe offer fixed shifts, one weekend off in two, and training in our billing system.",
+    "keywords": [
+      "stock",
+      "cash",
+      "rosters",
+      "team",
+      "complaints",
+      "store",
+      "customers"
+    ]
+  },
+  "service": {
+    "title": "Customer Service Executive",
+    "jd": "FreshMart delivers groceries to 4,000 homes a week. You will help when something goes wrong.\n\nWhat you will do\n- Answer calls and chats about orders, refunds and deliveries\n- Follow each problem until it is solved\n- Tell our stores and riders what customers are saying\n\nWhat matters to us\nYou are patient, clear and good at following up. Experience at any counter, helpdesk or delivery job counts.",
+    "keywords": [
+      "calls",
+      "chats",
+      "refunds",
+      "orders",
+      "follow",
+      "customers",
+      "problem"
+    ]
+  },
+  "frontend": {
+    "title": "Frontend Developer",
+    "jd": "Nimbus is looking for a frontend developer to work on the screens clinic staff use all day.\n\nWhat you will do\n- Build features in React and TypeScript\n- Keep pages fast on old office computers\n- Write tests for what you build\n- Make our forms work for everyone, including people who use a keyboard or a screen reader\n\nWhat matters to us\nWork you can show us. We do not ask for a degree.",
+    "keywords": [
+      "react",
+      "typescript",
+      "tests",
+      "pages",
+      "keyboard",
+      "forms",
+      "features"
+    ]
+  },
+  "accounts": {
+    "title": "Accounts Executive",
+    "jd": "Nimbus is looking for an accounts executive to keep our books accurate and on time.\n\nWhat you will do\n- File GST and TDS returns\n- Match bank statements every week\n- Send invoices and follow up on late payments\n- Help close the books each month\n\nWhat matters to us\nCare, honesty and good habits. Experience in any office that handles money counts.",
+    "keywords": [
+      "gst",
+      "tds",
+      "bank",
+      "invoices",
+      "payments",
+      "tally",
+      "excel"
+    ]
+  }
+}

@@ -1,0 +1,4333 @@
+id,job,cv,hr_label
+"p001","store","Floor Supervisor, Salem, 6 years of experience
+- Wrote articles for a travel site
+- Trained gym members
+- Kept the godown tidy and never ran out of fast movers
+Education: [removed] City College, Indore","0"
+"p002","service","Helpdesk Associate, Pune, 0 years of experience
+- Processed refunds and fixed order problems
+- Followed each problem until it was solved
+- Enjoys learning new things
+- Drove a delivery van
+- Wired homes and small offices
+Education: Modern College, Mysuru","0"
+"p003","frontend","Software Engineer, Pune, 5 years of experience
+- Enjoys learning new things
+- Speaks three languages
+- Made the screens our clients click through all day
+- Cut waiting time on old computers by half
+- Made forms work with a keyboard and a screen reader
+- Wired homes and small offices
+- Nothing went live without an automatic check
+- Comfortable with computers
+Education: [removed] National College, Mysuru","1"
+"p004","accounts","Accountant, Mysuru, 5 years of experience
+- Wrote articles for a travel site
+- Rang clients who owed us and got paid sooner
+- Wired homes and small offices
+- Matched bank statements every week
+- Kept all the accounts on the computer
+Education: City College, Kochi","1"
+"p005","store","Assistant Manager, Kochi, 6 years of experience
+- Counted every shelf on Mondays and stopped goods going missing
+- Took the day's takings to the bank
+- Taught school children
+- Speaks three languages
+- Prepared the store for festival peaks
+- Trained gym members
+- People asked for me when something went wrong
+- Looked after ten people and their days off
+Education: Modern College, Bhopal","1"
+"p006","service","Assistant, Indore, 3 years of experience
+- Comfortable with computers
+- Sold mobile phones at a kiosk
+- Enjoys learning new things
+Education: City College, Jaipur","0"
+"p007","frontend","Web Developer, Jaipur, 0 years of experience
+- Plays cricket at weekends
+- Wired homes and small offices
+- Made pages load faster
+- Read my colleagues' code and gave friendly notes
+- Enjoys learning new things
+- Built the whole website with components and typed code
+Education: City College, Kochi","0"
+"p008","accounts","Accounts Assistant, Kochi, 7 years of experience
+- Plays cricket at weekends
+- Trained gym members
+- Kept all the accounts on the computer
+- Rang clients who owed us and got paid sooner
+Education: [removed] City College, Bhopal","1"
+"p009","store","Assistant Manager, Jaipur, 6 years of experience
+- Improved customer feedback by handling complaints
+- Comfortable with computers
+- Sold mobile phones at a kiosk
+- Prepared the store for festival peaks
+- Decided who works which shift for ten helpers
+- Good at working with people
+- Managed stock counts and cut stock loss
+Education: National College, Pune","1"
+"p010","service","Assistant, Nashik, 3 years of experience
+- Trained gym members
+- Speaks three languages
+- Enjoys learning new things
+Education: Modern College, Mysuru","0"
+"p011","frontend","Assistant, Indore, 0 years of experience
+- Good at working with people
+- Wrote articles for a travel site
+- Wired homes and small offices
+- Speaks three languages
+Education: [removed] City College, Nashik","0"
+"p012","accounts","Accountant, Mysuru, 7 years of experience
+- Used Tally and Excel every day
+- Sold mobile phones at a kiosk
+- Good at working with people
+- Filed GST and TDS returns on time
+- Sent invoices and followed up payments
+Education: Modern College, Kochi","1"
+"p013","store","Assistant Manager, Salem, 1 years of experience
+- Led a team and prepared rosters
+- Enjoys learning new things
+- Prepared the store for festival peaks
+- Wired homes and small offices
+- Wrote articles for a travel site
+- Sold mobile phones at a kiosk
+Education: National College, Nashik","0"
+"p014","service","Assistant, Nashik, 4 years of experience
+- Comfortable with computers
+- Good at working with people
+- Sold mobile phones at a kiosk
+- Wired homes and small offices
+Education: [removed] National College, Jaipur","0"
+"p015","frontend","Frontend Developer, Nashik, 2 years of experience
+- Volunteer at the local library
+- Reviewed pull requests with the team
+- Comfortable with computers
+Education: National College, Indore","0"
+"p016","accounts","Accounts Executive, Bhopal, 3 years of experience
+- Used Tally and Excel every day
+- Sold mobile phones at a kiosk
+- Plays cricket at weekends
+- Drove a delivery van
+Education: City College, Bhopal","0"
+"p017","store","Assistant, Jaipur, 0 years of experience
+- Trained gym members
+- Volunteer at the local library
+Education: National College, Kochi","0"
+"p018","service","Assistant, Kochi, 5 years of experience
+- Drove a delivery van
+- Wrote articles for a travel site
+- Good at working with people
+Education: City College, Pune","0"
+"p019","frontend","Web Developer, Nashik, 8 years of experience
+- Read my colleagues' code and gave friendly notes
+- Enjoys learning new things
+- Drove a delivery van
+Education: [removed] City College, Jaipur","0"
+"p020","accounts","Accounts Executive, Salem, 8 years of experience
+- Comfortable with computers
+- Prepared monthly GST returns
+- Found every missing rupee by month end
+- Volunteer at the local library
+- Wrote articles for a travel site
+- Rang clients who owed us and got paid sooner
+Education: [removed] Modern College, Kochi","1"
+"p021","store","Shop In-charge, Mysuru, 7 years of experience
+- Kept the godown tidy and never ran out of fast movers
+- Enjoys learning new things
+- Comfortable with computers
+- Volunteer at the local library
+- Took the day's takings to the bank
+- Got the shop ready weeks before Diwali
+- Led a team and prepared rosters
+- Improved customer feedback by handling complaints
+- Taught school children
+Education: City College, Pune","1"
+"p022","service","Front Desk Assistant, Nashik, 8 years of experience
+- Volunteer at the local library
+- Processed refunds and fixed order problems
+- Explained policies to customers clearly
+- Comfortable with computers
+- Wired homes and small offices
+- Handled 60 calls and chats a day
+- Enjoys learning new things
+Education: Modern College, Mysuru","1"
+"p023","frontend","UI Developer, Jaipur, 2 years of experience
+- Sold mobile phones at a kiosk
+- Reviewed pull requests with the team
+- Made pages load faster
+- Enjoys learning new things
+- Plays cricket at weekends
+- Made forms work with a keyboard and a screen reader
+- Shipped React pages used every day
+- Raised test coverage with component tests
+Education: City College, Indore","1"
+"p024","accounts","Office Administrator, Mysuru, 7 years of experience
+- Comfortable with computers
+- Rang clients who owed us and got paid sooner
+- Sold mobile phones at a kiosk
+- Wrote articles for a travel site
+Education: [removed] National College, Salem","0"
+"p025","store","Assistant, Kochi, 2 years of experience
+- Sold mobile phones at a kiosk
+- Wired homes and small offices
+Education: National College, Mysuru","0"
+"p026","service","Support Executive, Jaipur, 4 years of experience
+- Wired homes and small offices
+- Taught school children
+- Volunteer at the local library
+- Gave money back when we got it wrong
+- Rang people back the next day to check
+- Handled 60 calls and chats a day
+Education: [removed] National College, Indore","1"
+"p027","frontend","UI Developer, Indore, 0 years of experience
+- People who cannot see the screen can use what I build
+- Taught school children
+- Trained gym members
+- Enjoys learning new things
+- Wrote tests for every feature
+- Made the screens our clients click through all day
+- Cut waiting time on old computers by half
+- Good at working with people
+- Reviewed pull requests with the team
+Education: [removed] Modern College, Indore","1"
+"p028","accounts","Accounts Assistant, Indore, 6 years of experience
+- Sent invoices and followed up payments
+- Speaks three languages
+- Sent the tax papers before the date every month
+- Good at working with people
+- Enjoys learning new things
+- Found every missing rupee by month end
+- Drove a delivery van
+- Used Tally and Excel every day
+Education: [removed] Modern College, Salem","1"
+"p029","store","Store Manager, Nashik, 4 years of experience
+- Prepared the store for festival peaks
+- Enjoys learning new things
+- Plays cricket at weekends
+Education: City College, Pune","0"
+"p030","service","Helpdesk Associate, Bhopal, 8 years of experience
+- Speaks three languages
+- Drove a delivery van
+- Gave money back when we got it wrong
+Education: [removed] National College, Nashik","0"
+"p031","frontend","Software Engineer, Indore, 8 years of experience
+- Made forms work with a keyboard and a screen reader
+- Built features in React and TypeScript
+- Made pages load faster
+- Read my colleagues' code and gave friendly notes
+- Plays cricket at weekends
+- Comfortable with computers
+- Raised test coverage with component tests
+Education: Modern College, Nashik","1"
+"p032","accounts","Accounts Assistant, Jaipur, 5 years of experience
+- Closed the books with bank matching
+- Wrote articles for a travel site
+- Plays cricket at weekends
+- Sold mobile phones at a kiosk
+- Good at working with people
+Education: Modern College, Salem","1"
+"p033","store","Floor Supervisor, Kochi, 5 years of experience
+- Calmed upset shoppers and put things right
+- Taught school children
+- Kept the godown tidy and never ran out of fast movers
+- Good at working with people
+- Trained gym members
+- Plays cricket at weekends
+- Took the day's takings to the bank
+- Planned rosters for a team of 10
+- Got the shop ready weeks before Diwali
+Education: [removed] National College, Kochi","1"
+"p034","service","Counter Staff, Jaipur, 2 years of experience
+- Drove a delivery van
+- Sold mobile phones at a kiosk
+- Enjoys learning new things
+- Found missing parcels and sent them again
+Education: [removed] Modern College, Pune","0"
+"p035","frontend","Frontend Developer, Kochi, 4 years of experience
+- Reviewed pull requests with the team
+- Wrote tests for every feature
+- People who cannot see the screen can use what I build
+- Made pages load faster
+- Built the whole website with components and typed code
+- Wrote articles for a travel site
+- Good at working with people
+- Plays cricket at weekends
+Education: [removed] National College, Bhopal","1"
+"p036","accounts","Assistant, Nashik, 4 years of experience
+- Taught school children
+- Volunteer at the local library
+- Drove a delivery van
+Education: [removed] National College, Mysuru","0"
+"p037","store","Store Manager, Mysuru, 1 years of experience
+- Wired homes and small offices
+- Ran weekly stock audits for the store
+- Prepared the store for festival peaks
+- Good at working with people
+- Plays cricket at weekends
+- Settled customer complaints within a day
+- Sold mobile phones at a kiosk
+Education: Modern College, Pune","0"
+"p038","service","Assistant, Pune, 5 years of experience
+- Good at working with people
+- Comfortable with computers
+Education: National College, Pune","0"
+"p039","frontend","Assistant, Salem, 5 years of experience
+- Wrote articles for a travel site
+- Speaks three languages
+- Trained gym members
+Education: City College, Pune","0"
+"p040","accounts","Accounts Executive, Jaipur, 2 years of experience
+- Kept all the accounts on the computer
+- Found every missing rupee by month end
+- Never paid a late fee to the tax office
+- Enjoys learning new things
+- Wrote articles for a travel site
+Education: [removed] Modern College, Indore","1"
+"p041","store","Floor Supervisor, Bhopal, 3 years of experience
+- Plays cricket at weekends
+- Taught school children
+- Led a team and prepared rosters
+- Enjoys learning new things
+- Ran weekly stock audits for the store
+- Prepared the store for festival peaks
+- Trained gym members
+Education: City College, Salem","1"
+"p042","service","Front Desk Assistant, Nashik, 3 years of experience
+- Plays cricket at weekends
+- Answered customer calls and chats about orders
+- Speaks three languages
+Education: National College, Pune","0"
+"p043","frontend","Web Developer, Bhopal, 1 years of experience
+- Reviewed pull requests with the team
+- Wrote tests for every feature
+- Drove a delivery van
+- People who cannot see the screen can use what I build
+- Cut waiting time on old computers by half
+- Built the whole website with components and typed code
+- Trained gym members
+Education: [removed] Modern College, Pune","1"
+"p044","accounts","Assistant, Indore, 8 years of experience
+- Trained gym members
+- Volunteer at the local library
+- Drove a delivery van
+Education: [removed] Modern College, Nashik","0"
+"p045","store","Store Manager, Salem, 1 years of experience
+- Trained gym members
+- Closed the cash every night
+- Ran weekly stock audits for the store
+- Wired homes and small offices
+- Prepared the store for festival peaks
+- Speaks three languages
+Education: Modern College, Mysuru","1"
+"p046","service","Support Executive, Mysuru, 7 years of experience
+- Wrote articles for a travel site
+- Followed each problem until it was solved
+- Taught school children
+- Explained policies to customers clearly
+- Processed refunds and fixed order problems
+- Picked up the phone all day and sorted things out
+Education: Modern College, Jaipur","1"
+"p047","frontend","Frontend Developer, Nashik, 6 years of experience
+- Wrote tests for every feature
+- Wired homes and small offices
+- Read my colleagues' code and gave friendly notes
+- Enjoys learning new things
+- Speaks three languages
+- Made the screens our clients click through all day
+- Made pages load faster
+- Wrote articles for a travel site
+- Made forms work with a keyboard and a screen reader
+Education: [removed] Modern College, Nashik","1"
+"p048","accounts","Assistant, Indore, 2 years of experience
+- Comfortable with computers
+- Speaks three languages
+Education: National College, Salem","0"
+"p049","store","Floor Supervisor, Mysuru, 0 years of experience
+- Enjoys learning new things
+- Comfortable with computers
+- Drove a delivery van
+- Counted every shelf on Mondays and stopped goods going missing
+Education: City College, Indore","0"
+"p050","service","Support Executive, Kochi, 0 years of experience
+- Processed refunds and fixed order problems
+- Sold mobile phones at a kiosk
+- Wired homes and small offices
+- Followed each problem until it was solved
+- Explained policies to customers clearly
+- Volunteer at the local library
+- Replied to messages from buyers
+Education: National College, Kochi","1"
+"p051","frontend","Software Engineer, Indore, 7 years of experience
+- Plays cricket at weekends
+- Wrote tests for every feature
+- Built features in React and TypeScript
+- Made pages load faster
+- Wired homes and small offices
+- Made forms work with a keyboard and a screen reader
+Education: National College, Bhopal","1"
+"p052","accounts","Accounts Assistant, Nashik, 4 years of experience
+- Enjoys learning new things
+- Trained gym members
+- Wired homes and small offices
+- Comfortable with computers
+- Sent invoices and followed up payments
+Education: National College, Nashik","0"
+"p053","store","Shop In-charge, Indore, 6 years of experience
+- Trained gym members
+- Managed stock counts and cut stock loss
+- Wired homes and small offices
+- Took the day's takings to the bank
+- Drove a delivery van
+- Plays cricket at weekends
+- Improved customer feedback by handling complaints
+- Planned rosters for a team of 10
+- Got the shop ready weeks before Diwali
+Education: [removed] City College, Pune","1"
+"p054","service","Assistant, Indore, 8 years of experience
+- Drove a delivery van
+- Wired homes and small offices
+Education: [removed] National College, Salem","0"
+"p055","frontend","UI Developer, Salem, 7 years of experience
+- Plays cricket at weekends
+- Cut waiting time on old computers by half
+- Sold mobile phones at a kiosk
+- Made forms work with a keyboard and a screen reader
+- Shipped React pages used every day
+- Reviewed pull requests with the team
+- Wrote articles for a travel site
+- Comfortable with computers
+- Wrote tests for every feature
+Education: City College, Bhopal","1"
+"p056","accounts","Office Administrator, Nashik, 1 years of experience
+- Never paid a late fee to the tax office
+- Sold mobile phones at a kiosk
+- Good at working with people
+- Enjoys learning new things
+- Taught school children
+Education: [removed] City College, Kochi","0"
+"p057","store","Floor Supervisor, Jaipur, 5 years of experience
+- Led a team and prepared rosters
+- Handled daily cash and bank deposits
+- Prepared the store for festival peaks
+- Sold mobile phones at a kiosk
+- Good at working with people
+- Calmed upset shoppers and put things right
+- Managed stock counts and cut stock loss
+- Comfortable with computers
+- Wrote articles for a travel site
+Education: Modern College, Pune","1"
+"p058","service","Counter Staff, Pune, 6 years of experience
+- Speaks three languages
+- Processed refunds and fixed order problems
+- Explained policies to customers clearly
+- Enjoys learning new things
+- Trained gym members
+- Wrote articles for a travel site
+- Kept a notebook of promises and finished them all
+Education: National College, Salem","1"
+"p059","frontend","Software Engineer, Indore, 0 years of experience
+- Good at working with people
+- Enjoys learning new things
+- Trained gym members
+- Read my colleagues' code and gave friendly notes
+- Raised test coverage with component tests
+- Made pages load faster
+- Shipped React pages used every day
+Education: City College, Kochi","1"
+"p060","accounts","Assistant, Bhopal, 2 years of experience
+- Good at working with people
+- Sold mobile phones at a kiosk
+- Comfortable with computers
+Education: [removed] City College, Indore","0"
+"p061","store","Floor Supervisor, Salem, 4 years of experience
+- Good at working with people
+- Ran weekly stock audits for the store
+- Led a team and prepared rosters
+- Plays cricket at weekends
+Education: [removed] City College, Kochi","0"
+"p062","service","Assistant, Bhopal, 4 years of experience
+- Drove a delivery van
+- Taught school children
+Education: City College, Nashik","0"
+"p063","frontend","Software Engineer, Nashik, 0 years of experience
+- Plays cricket at weekends
+- Reviewed pull requests with the team
+- Cut waiting time on old computers by half
+- Drove a delivery van
+- Built features in React and TypeScript
+Education: National College, Jaipur","0"
+"p064","accounts","Accountant, Bhopal, 1 years of experience
+- Good at working with people
+- Plays cricket at weekends
+- Wired homes and small offices
+- Used Tally and Excel every day
+- Closed the books with bank matching
+- Filed GST and TDS returns on time
+Education: [removed] Modern College, Pune","0"
+"p065","store","Assistant Manager, Bhopal, 8 years of experience
+- Tallied the till at closing time
+- Taught school children
+- Led a team and prepared rosters
+- Drove a delivery van
+- Sold mobile phones at a kiosk
+- Prepared the store for festival peaks
+Education: National College, Indore","1"
+"p066","service","Support Executive, Jaipur, 8 years of experience
+- Wrote articles for a travel site
+- Taught school children
+- Gave money back when we got it wrong
+- Followed each problem until it was solved
+- Told people the rules in simple words
+- Wired homes and small offices
+- Plays cricket at weekends
+Education: [removed] City College, Pune","1"
+"p067","frontend","Software Engineer, Nashik, 0 years of experience
+- Sold mobile phones at a kiosk
+- Speaks three languages
+- Comfortable with computers
+- People who cannot see the screen can use what I build
+- Cut waiting time on old computers by half
+- Volunteer at the local library
+- Built the whole website with components and typed code
+Education: [removed] City College, Pune","0"
+"p068","accounts","Accounts Assistant, Pune, 2 years of experience
+- Volunteer at the local library
+- Never paid a late fee to the tax office
+- Wired homes and small offices
+- Rang clients who owed us and got paid sooner
+Education: [removed] City College, Mysuru","0"
+"p069","store","Store Manager, Salem, 7 years of experience
+- Took the day's takings to the bank
+- Trained gym members
+- People asked for me when something went wrong
+- Drove a delivery van
+Education: [removed] National College, Jaipur","0"
+"p070","service","Assistant, Nashik, 8 years of experience
+- Wrote articles for a travel site
+- Drove a delivery van
+- Speaks three languages
+- Plays cricket at weekends
+Education: Modern College, Mysuru","0"
+"p071","frontend","Assistant, Indore, 7 years of experience
+- Plays cricket at weekends
+- Drove a delivery van
+- Taught school children
+- Enjoys learning new things
+Education: [removed] City College, Pune","0"
+"p072","accounts","Office Administrator, Mysuru, 5 years of experience
+- Enjoys learning new things
+- Wrote articles for a travel site
+- Closed the books with bank matching
+- Used Tally and Excel every day
+- Sent invoices and followed up payments
+- Volunteer at the local library
+Education: [removed] Modern College, Indore","1"
+"p073","store","Store Manager, Indore, 2 years of experience
+- Enjoys learning new things
+- Tallied the till at closing time
+- Managed stock counts and cut stock loss
+- Trained gym members
+Education: City College, Kochi","0"
+"p074","service","Support Executive, Pune, 4 years of experience
+- Followed each problem until it was solved
+- Volunteer at the local library
+- Good at working with people
+- Sold mobile phones at a kiosk
+- Handled 60 calls and chats a day
+- Explained policies to customers clearly
+- Processed refunds and fixed order problems
+Education: City College, Salem","1"
+"p075","frontend","Web Developer, Kochi, 6 years of experience
+- Raised test coverage with component tests
+- Cut waiting time on old computers by half
+- Sold mobile phones at a kiosk
+- Taught school children
+- Good at working with people
+Education: [removed] City College, Salem","0"
+"p076","accounts","Accountant, Salem, 3 years of experience
+- Prepared monthly GST returns
+- Closed the books with bank matching
+- Sent invoices and followed up payments
+- Trained gym members
+- Enjoys learning new things
+Education: National College, Salem","1"
+"p077","store","Store Manager, Kochi, 0 years of experience
+- Wrote articles for a travel site
+- Drove a delivery van
+- People asked for me when something went wrong
+- Wired homes and small offices
+Education: [removed] Modern College, Salem","0"
+"p078","service","Counter Staff, Pune, 5 years of experience
+- Explained policies to customers clearly
+- Wired homes and small offices
+- Speaks three languages
+- Found missing parcels and sent them again
+- Tracked open tickets and follow-ups
+Education: City College, Mysuru","1"
+"p079","frontend","UI Developer, Jaipur, 3 years of experience
+- Read my colleagues' code and gave friendly notes
+- Cut waiting time on old computers by half
+- Made forms work with a keyboard and a screen reader
+- Trained gym members
+- Built the whole website with components and typed code
+- Nothing went live without an automatic check
+- Plays cricket at weekends
+Education: [removed] National College, Nashik","1"
+"p080","accounts","Accounts Assistant, Jaipur, 4 years of experience
+- Plays cricket at weekends
+- Prepared monthly GST returns
+- Speaks three languages
+- Checked our passbook against the register on Fridays
+- Sent invoices and followed up payments
+- Enjoys learning new things
+- Used Tally and Excel every day
+- Comfortable with computers
+Education: City College, Mysuru","1"
+"p081","store","Assistant, Nashik, 5 years of experience
+- Wrote articles for a travel site
+- Enjoys learning new things
+- Taught school children
+Education: City College, Pune","0"
+"p082","service","Counter Staff, Nashik, 7 years of experience
+- Good at working with people
+- Explained policies to customers clearly
+- Comfortable with computers
+- Taught school children
+- Tracked open tickets and follow-ups
+- Found missing parcels and sent them again
+- Volunteer at the local library
+Education: [removed] Modern College, Salem","1"
+"p083","frontend","Assistant, Kochi, 4 years of experience
+- Taught school children
+- Volunteer at the local library
+- Speaks three languages
+Education: National College, Kochi","0"
+"p084","accounts","Office Administrator, Jaipur, 6 years of experience
+- Comfortable with computers
+- Taught school children
+- Trained gym members
+- Prepared monthly GST returns
+- Rang clients who owed us and got paid sooner
+Education: Modern College, Bhopal","1"
+"p085","store","Assistant Manager, Salem, 5 years of experience
+- Wrote articles for a travel site
+- Enjoys learning new things
+- Tallied the till at closing time
+Education: [removed] Modern College, Kochi","0"
+"p086","service","Assistant, Kochi, 5 years of experience
+- Trained gym members
+- Comfortable with computers
+- Plays cricket at weekends
+Education: [removed] Modern College, Kochi","0"
+"p087","frontend","Web Developer, Kochi, 1 years of experience
+- Drove a delivery van
+- Enjoys learning new things
+- Taught school children
+- Made pages load faster
+- Good at working with people
+Education: National College, Jaipur","0"
+"p088","accounts","Accountant, Pune, 8 years of experience
+- Drove a delivery van
+- Trained gym members
+- Sent invoices and followed up payments
+- Comfortable with computers
+- Sent the tax papers before the date every month
+- Good at working with people
+- Used Tally and Excel every day
+Education: [removed] City College, Bhopal","1"
+"p089","store","Shop In-charge, Jaipur, 8 years of experience
+- Counted every shelf on Mondays and stopped goods going missing
+- Volunteer at the local library
+- Comfortable with computers
+- Good at working with people
+Education: Modern College, Salem","0"
+"p090","service","Assistant, Salem, 4 years of experience
+- Wired homes and small offices
+- Speaks three languages
+- Trained gym members
+Education: National College, Mysuru","0"
+"p091","frontend","Assistant, Indore, 3 years of experience
+- Wrote articles for a travel site
+- Plays cricket at weekends
+Education: [removed] National College, Pune","0"
+"p092","accounts","Accounts Assistant, Bhopal, 8 years of experience
+- Matched bank statements every week
+- Sent invoices and followed up payments
+- Wrote articles for a travel site
+- Drove a delivery van
+- Used Tally and Excel every day
+Education: National College, Pune","1"
+"p093","store","Assistant Manager, Nashik, 2 years of experience
+- Good at working with people
+- Planned rosters for a team of 10
+- Wrote articles for a travel site
+- Sold mobile phones at a kiosk
+- Prepared the store for festival peaks
+- Settled customer complaints within a day
+Education: National College, Salem","0"
+"p094","service","Front Desk Assistant, Indore, 7 years of experience
+- Trained gym members
+- Good at working with people
+- Handled 60 calls and chats a day
+- Explained policies to customers clearly
+- Tracked open tickets and follow-ups
+- Processed refunds and fixed order problems
+- Drove a delivery van
+Education: Modern College, Mysuru","1"
+"p095","frontend","Web Developer, Bhopal, 6 years of experience
+- Speaks three languages
+- Made forms work with a keyboard and a screen reader
+- Shipped React pages used every day
+- Made pages load faster
+- Volunteer at the local library
+Education: Modern College, Bhopal","1"
+"p096","accounts","Accounts Executive, Jaipur, 4 years of experience
+- Drove a delivery van
+- Taught school children
+- Sent invoices and followed up payments
+- Closed the books with bank matching
+- Trained gym members
+- Good at working with people
+Education: City College, Kochi","1"
+"p097","store","Floor Supervisor, Pune, 0 years of experience
+- Handled daily cash and bank deposits
+- Looked after ten people and their days off
+- Taught school children
+- Wired homes and small offices
+Education: [removed] City College, Kochi","0"
+"p098","service","Assistant, Bhopal, 8 years of experience
+- Good at working with people
+- Plays cricket at weekends
+- Wired homes and small offices
+Education: National College, Jaipur","0"
+"p099","frontend","UI Developer, Nashik, 8 years of experience
+- Comfortable with computers
+- Good at working with people
+- Made the screens our clients click through all day
+- Checked my own work with scripts before release
+Education: [removed] Modern College, Pune","0"
+"p100","accounts","Office Administrator, Bhopal, 8 years of experience
+- Comfortable with computers
+- Plays cricket at weekends
+- Prepared monthly GST returns
+- Speaks three languages
+- Matched bank statements every week
+- Used Tally and Excel every day
+Education: National College, Kochi","1"
+"p101","store","Assistant, Salem, 6 years of experience
+- Good at working with people
+- Volunteer at the local library
+- Plays cricket at weekends
+Education: [removed] Modern College, Indore","0"
+"p102","service","Helpdesk Associate, Nashik, 3 years of experience
+- Wrote articles for a travel site
+- Handled 60 calls and chats a day
+- Speaks three languages
+- Volunteer at the local library
+- Taught school children
+Education: National College, Mysuru","0"
+"p103","frontend","Software Engineer, Indore, 6 years of experience
+- Trained gym members
+- Volunteer at the local library
+- Wrote articles for a travel site
+- Wrote tests for every feature
+- Speaks three languages
+Education: [removed] Modern College, Nashik","0"
+"p104","accounts","Accountant, Kochi, 8 years of experience
+- Sent invoices and followed up payments
+- Matched bank statements every week
+- Used Tally and Excel every day
+- Wrote articles for a travel site
+- Speaks three languages
+Education: City College, Indore","1"
+"p105","store","Shop In-charge, Bhopal, 6 years of experience
+- Trained gym members
+- Prepared the store for festival peaks
+- People asked for me when something went wrong
+- Sold mobile phones at a kiosk
+- Tallied the till at closing time
+- Drove a delivery van
+- Led a team and prepared rosters
+- Enjoys learning new things
+Education: National College, Indore","1"
+"p106","service","Front Desk Assistant, Nashik, 0 years of experience
+- Speaks three languages
+- Followed each problem until it was solved
+- Drove a delivery van
+- Wrote articles for a travel site
+- Processed refunds and fixed order problems
+- Enjoys learning new things
+Education: City College, Jaipur","0"
+"p107","frontend","Web Developer, Jaipur, 3 years of experience
+- Reviewed pull requests with the team
+- Made pages load faster
+- Built features in React and TypeScript
+- Trained gym members
+- Speaks three languages
+Education: National College, Kochi","0"
+"p108","accounts","Accounts Executive, Kochi, 6 years of experience
+- Trained gym members
+- Wrote articles for a travel site
+- Used Tally and Excel every day
+- Closed the books with bank matching
+Education: Modern College, Bhopal","1"
+"p109","store","Shop In-charge, Jaipur, 2 years of experience
+- Drove a delivery van
+- Ran weekly stock audits for the store
+- Taught school children
+- Good at working with people
+- Enjoys learning new things
+Education: Modern College, Jaipur","0"
+"p110","service","Front Desk Assistant, Kochi, 2 years of experience
+- Replied to messages from buyers
+- Sold mobile phones at a kiosk
+- Comfortable with computers
+- Followed each problem until it was solved
+- Processed refunds and fixed order problems
+- Drove a delivery van
+- Explained policies to customers clearly
+Education: National College, Bhopal","1"
+"p111","frontend","UI Developer, Indore, 4 years of experience
+- Made pages load faster
+- Enjoys learning new things
+- Shipped React pages used every day
+- Comfortable with computers
+- Speaks three languages
+- Plays cricket at weekends
+- Reviewed pull requests with the team
+Education: City College, Nashik","1"
+"p112","accounts","Accounts Executive, Indore, 1 years of experience
+- Filed GST and TDS returns on time
+- Sent invoices and followed up payments
+- Enjoys learning new things
+- Drove a delivery van
+- Trained gym members
+- Speaks three languages
+- Found every missing rupee by month end
+Education: City College, Kochi","1"
+"p113","store","Shop In-charge, Nashik, 1 years of experience
+- Tallied the till at closing time
+- Speaks three languages
+- Good at working with people
+- Enjoys learning new things
+Education: [removed] Modern College, Salem","0"
+"p114","service","Front Desk Assistant, Indore, 1 years of experience
+- Handled 60 calls and chats a day
+- Taught school children
+- Tracked open tickets and follow-ups
+- Volunteer at the local library
+- Processed refunds and fixed order problems
+Education: City College, Kochi","0"
+"p115","frontend","UI Developer, Pune, 7 years of experience
+- Made the screens our clients click through all day
+- Volunteer at the local library
+- Reviewed pull requests with the team
+- Taught school children
+- Wrote tests for every feature
+Education: Modern College, Kochi","1"
+"p116","accounts","Accounts Assistant, Kochi, 1 years of experience
+- Wired homes and small offices
+- Drove a delivery van
+- Kept all the accounts on the computer
+- Found every missing rupee by month end
+- Comfortable with computers
+- Never paid a late fee to the tax office
+Education: [removed] Modern College, Indore","1"
+"p117","store","Store Manager, Kochi, 3 years of experience
+- Plays cricket at weekends
+- Looked after ten people and their days off
+- Improved customer feedback by handling complaints
+- Closed the cash every night
+- Comfortable with computers
+- Prepared the store for festival peaks
+Education: National College, Salem","1"
+"p118","service","Assistant, Nashik, 3 years of experience
+- Enjoys learning new things
+- Taught school children
+- Speaks three languages
+Education: [removed] National College, Bhopal","0"
+"p119","frontend","Frontend Developer, Mysuru, 2 years of experience
+- Trained gym members
+- Wrote articles for a travel site
+- Good at working with people
+- Cut waiting time on old computers by half
+- People who cannot see the screen can use what I build
+- Reviewed pull requests with the team
+- Comfortable with computers
+Education: City College, Nashik","1"
+"p120","accounts","Accounts Executive, Kochi, 6 years of experience
+- Volunteer at the local library
+- Taught school children
+- Used Tally and Excel every day
+- Filed GST and TDS returns on time
+- Sold mobile phones at a kiosk
+- Enjoys learning new things
+- Matched bank statements every week
+Education: Modern College, Bhopal","1"
+"p121","store","Floor Supervisor, Kochi, 8 years of experience
+- Volunteer at the local library
+- Calmed upset shoppers and put things right
+- Planned rosters for a team of 10
+- Speaks three languages
+- Trained gym members
+- Managed stock counts and cut stock loss
+- Sold mobile phones at a kiosk
+Education: National College, Jaipur","1"
+"p122","service","Counter Staff, Kochi, 4 years of experience
+- Explained policies to customers clearly
+- Drove a delivery van
+- Wired homes and small offices
+- Enjoys learning new things
+- Answered customer calls and chats about orders
+- Volunteer at the local library
+Education: City College, Jaipur","1"
+"p123","frontend","Web Developer, Kochi, 5 years of experience
+- Wrote tests for every feature
+- Made forms work with a keyboard and a screen reader
+- Speaks three languages
+- Plays cricket at weekends
+Education: City College, Nashik","1"
+"p124","accounts","Assistant, Pune, 1 years of experience
+- Trained gym members
+- Comfortable with computers
+- Volunteer at the local library
+- Sold mobile phones at a kiosk
+Education: National College, Indore","0"
+"p125","store","Assistant, Jaipur, 4 years of experience
+- Comfortable with computers
+- Good at working with people
+Education: City College, Salem","0"
+"p126","service","Support Executive, Nashik, 0 years of experience
+- Wrote articles for a travel site
+- Explained policies to customers clearly
+- Replied to messages from buyers
+- Trained gym members
+- Comfortable with computers
+- Tracked open tickets and follow-ups
+- Wired homes and small offices
+Education: City College, Indore","0"
+"p127","frontend","Frontend Developer, Mysuru, 6 years of experience
+- Made the screens our clients click through all day
+- Cut waiting time on old computers by half
+- People who cannot see the screen can use what I build
+- Sold mobile phones at a kiosk
+- Speaks three languages
+- Wired homes and small offices
+Education: [removed] National College, Nashik","1"
+"p128","accounts","Accountant, Kochi, 0 years of experience
+- Used Tally and Excel every day
+- Sent invoices and followed up payments
+- Prepared monthly GST returns
+- Taught school children
+- Good at working with people
+- Comfortable with computers
+- Closed the books with bank matching
+Education: Modern College, Bhopal","1"
+"p129","store","Assistant, Mysuru, 1 years of experience
+- Volunteer at the local library
+- Plays cricket at weekends
+- Taught school children
+- Speaks three languages
+Education: National College, Pune","0"
+"p130","service","Front Desk Assistant, Salem, 2 years of experience
+- Plays cricket at weekends
+- Rang people back the next day to check
+- Found missing parcels and sent them again
+- Comfortable with computers
+- Speaks three languages
+Education: [removed] City College, Mysuru","0"
+"p131","frontend","Frontend Developer, Jaipur, 4 years of experience
+- Read my colleagues' code and gave friendly notes
+- Sold mobile phones at a kiosk
+- Trained gym members
+- Checked my own work with scripts before release
+- Made pages load faster
+Education: [removed] National College, Pune","1"
+"p132","accounts","Accountant, Jaipur, 7 years of experience
+- Sent the tax papers before the date every month
+- Plays cricket at weekends
+- Volunteer at the local library
+Education: City College, Pune","0"
+"p133","store","Shop In-charge, Jaipur, 8 years of experience
+- Speaks three languages
+- Volunteer at the local library
+- Prepared the store for festival peaks
+- Counted every shelf on Mondays and stopped goods going missing
+- Taught school children
+- People asked for me when something went wrong
+- Wrote articles for a travel site
+- Handled daily cash and bank deposits
+Education: [removed] City College, Bhopal","1"
+"p134","service","Assistant, Bhopal, 5 years of experience
+- Volunteer at the local library
+- Good at working with people
+Education: City College, Kochi","0"
+"p135","frontend","Assistant, Nashik, 4 years of experience
+- Wrote articles for a travel site
+- Plays cricket at weekends
+- Wired homes and small offices
+Education: Modern College, Kochi","0"
+"p136","accounts","Accounts Executive, Jaipur, 8 years of experience
+- Used Tally and Excel every day
+- Good at working with people
+- Wired homes and small offices
+Education: City College, Jaipur","0"
+"p137","store","Store Manager, Bhopal, 2 years of experience
+- People asked for me when something went wrong
+- Wired homes and small offices
+- Volunteer at the local library
+Education: [removed] National College, Bhopal","0"
+"p138","service","Helpdesk Associate, Nashik, 2 years of experience
+- Good at working with people
+- Answered customer calls and chats about orders
+- Drove a delivery van
+- Sold mobile phones at a kiosk
+- Explained policies to customers clearly
+- Processed refunds and fixed order problems
+Education: Modern College, Pune","0"
+"p139","frontend","Web Developer, Bhopal, 2 years of experience
+- Reviewed pull requests with the team
+- Sold mobile phones at a kiosk
+- People who cannot see the screen can use what I build
+- Trained gym members
+- Made the screens our clients click through all day
+- Taught school children
+- Speaks three languages
+Education: [removed] National College, Indore","0"
+"p140","accounts","Accounts Assistant, Jaipur, 7 years of experience
+- Wrote articles for a travel site
+- Filed GST and TDS returns on time
+- Enjoys learning new things
+Education: [removed] Modern College, Jaipur","0"
+"p141","store","Store Manager, Nashik, 1 years of experience
+- Got the shop ready weeks before Diwali
+- Improved customer feedback by handling complaints
+- Managed stock counts and cut stock loss
+- Taught school children
+- Took the day's takings to the bank
+- Trained gym members
+Education: [removed] Modern College, Mysuru","1"
+"p142","service","Assistant, Pune, 6 years of experience
+- Trained gym members
+- Enjoys learning new things
+- Speaks three languages
+- Good at working with people
+Education: National College, Jaipur","0"
+"p143","frontend","UI Developer, Bhopal, 0 years of experience
+- Read my colleagues' code and gave friendly notes
+- Nothing went live without an automatic check
+- Cut waiting time on old computers by half
+- Wrote articles for a travel site
+- Volunteer at the local library
+- Shipped React pages used every day
+- People who cannot see the screen can use what I build
+- Wired homes and small offices
+- Speaks three languages
+Education: [removed] City College, Pune","1"
+"p144","accounts","Assistant, Nashik, 8 years of experience
+- Wrote articles for a travel site
+- Taught school children
+- Good at working with people
+- Plays cricket at weekends
+Education: [removed] City College, Indore","0"
+"p145","store","Assistant Manager, Kochi, 3 years of experience
+- Sold mobile phones at a kiosk
+- Prepared the store for festival peaks
+- Led a team and prepared rosters
+- Handled daily cash and bank deposits
+- Comfortable with computers
+- Good at working with people
+- Managed stock counts and cut stock loss
+- Plays cricket at weekends
+- Settled customer complaints within a day
+Education: Modern College, Mysuru","1"
+"p146","service","Assistant, Mysuru, 0 years of experience
+- Trained gym members
+- Enjoys learning new things
+- Good at working with people
+Education: [removed] City College, Kochi","0"
+"p147","frontend","Software Engineer, Pune, 6 years of experience
+- People who cannot see the screen can use what I build
+- Read my colleagues' code and gave friendly notes
+- Made pages load faster
+- Made the screens our clients click through all day
+- Wired homes and small offices
+- Wrote tests for every feature
+- Volunteer at the local library
+Education: [removed] National College, Bhopal","1"
+"p148","accounts","Accounts Assistant, Jaipur, 8 years of experience
+- Drove a delivery van
+- Closed the books with bank matching
+- Used Tally and Excel every day
+- Plays cricket at weekends
+- Speaks three languages
+Education: City College, Jaipur","1"
+"p149","store","Floor Supervisor, Kochi, 8 years of experience
+- Ran weekly stock audits for the store
+- Led a team and prepared rosters
+- Sold mobile phones at a kiosk
+- Wired homes and small offices
+- Closed the cash every night
+- Calmed upset shoppers and put things right
+- Good at working with people
+Education: National College, Nashik","1"
+"p150","service","Counter Staff, Mysuru, 3 years of experience
+- Handled 60 calls and chats a day
+- Volunteer at the local library
+- Good at working with people
+- Drove a delivery van
+- Told people the rules in simple words
+Education: National College, Bhopal","1"
+"p151","frontend","Software Engineer, Jaipur, 6 years of experience
+- Comfortable with computers
+- Volunteer at the local library
+- Taught school children
+- Built features in React and TypeScript
+- Made forms work with a keyboard and a screen reader
+- Raised test coverage with component tests
+- Good at working with people
+- Made pages load faster
+- Reviewed pull requests with the team
+Education: Modern College, Bhopal","1"
+"p152","accounts","Assistant, Jaipur, 7 years of experience
+- Good at working with people
+- Wrote articles for a travel site
+- Enjoys learning new things
+- Plays cricket at weekends
+Education: [removed] Modern College, Salem","0"
+"p153","store","Assistant, Bhopal, 1 years of experience
+- Plays cricket at weekends
+- Wired homes and small offices
+Education: National College, Bhopal","0"
+"p154","service","Assistant, Salem, 7 years of experience
+- Sold mobile phones at a kiosk
+- Wired homes and small offices
+- Volunteer at the local library
+Education: [removed] City College, Kochi","0"
+"p155","frontend","Software Engineer, Nashik, 6 years of experience
+- Shipped React pages used every day
+- Taught school children
+- Read my colleagues' code and gave friendly notes
+- Volunteer at the local library
+- Good at working with people
+- Comfortable with computers
+- Cut waiting time on old computers by half
+Education: [removed] Modern College, Indore","1"
+"p156","accounts","Office Administrator, Indore, 7 years of experience
+- Taught school children
+- Comfortable with computers
+- Closed the books with bank matching
+- Wrote articles for a travel site
+- Rang clients who owed us and got paid sooner
+- Kept all the accounts on the computer
+Education: [removed] City College, Nashik","1"
+"p157","store","Floor Supervisor, Nashik, 6 years of experience
+- Wrote articles for a travel site
+- Led a team and prepared rosters
+- Drove a delivery van
+- Speaks three languages
+Education: City College, Indore","0"
+"p158","service","Counter Staff, Indore, 6 years of experience
+- Tracked open tickets and follow-ups
+- Sold mobile phones at a kiosk
+- Taught school children
+- Explained policies to customers clearly
+- Processed refunds and fixed order problems
+- Plays cricket at weekends
+Education: City College, Kochi","1"
+"p159","frontend","Web Developer, Pune, 6 years of experience
+- Shipped React pages used every day
+- Made pages load faster
+- Read my colleagues' code and gave friendly notes
+- Made forms work with a keyboard and a screen reader
+- Good at working with people
+- Volunteer at the local library
+- Wrote tests for every feature
+Education: City College, Mysuru","1"
+"p160","accounts","Office Administrator, Indore, 7 years of experience
+- Sent the tax papers before the date every month
+- Closed the books with bank matching
+- Comfortable with computers
+- Trained gym members
+Education: City College, Salem","1"
+"p161","store","Shop In-charge, Bhopal, 0 years of experience
+- Drove a delivery van
+- Speaks three languages
+- Comfortable with computers
+- Took the day's takings to the bank
+Education: National College, Nashik","0"
+"p162","service","Assistant, Bhopal, 4 years of experience
+- Sold mobile phones at a kiosk
+- Enjoys learning new things
+- Speaks three languages
+- Plays cricket at weekends
+Education: Modern College, Salem","0"
+"p163","frontend","Assistant, Salem, 3 years of experience
+- Wired homes and small offices
+- Drove a delivery van
+- Taught school children
+Education: National College, Jaipur","0"
+"p164","accounts","Accounts Assistant, Salem, 5 years of experience
+- Closed the books with bank matching
+- Wrote articles for a travel site
+- Sold mobile phones at a kiosk
+- Rang clients who owed us and got paid sooner
+Education: Modern College, Kochi","0"
+"p165","store","Shop In-charge, Salem, 5 years of experience
+- Good at working with people
+- Managed stock counts and cut stock loss
+- Handled daily cash and bank deposits
+- Calmed upset shoppers and put things right
+- Drove a delivery van
+- Plays cricket at weekends
+- Looked after ten people and their days off
+Education: [removed] Modern College, Pune","1"
+"p166","service","Counter Staff, Salem, 2 years of experience
+- Drove a delivery van
+- Processed refunds and fixed order problems
+- Volunteer at the local library
+- Followed each problem until it was solved
+- Wired homes and small offices
+Education: City College, Mysuru","0"
+"p167","frontend","Frontend Developer, Bhopal, 3 years of experience
+- Enjoys learning new things
+- Raised test coverage with component tests
+- Good at working with people
+- Plays cricket at weekends
+- Volunteer at the local library
+- Built the whole website with components and typed code
+- Read my colleagues' code and gave friendly notes
+- Cut waiting time on old computers by half
+- People who cannot see the screen can use what I build
+Education: [removed] Modern College, Jaipur","1"
+"p168","accounts","Assistant, Salem, 6 years of experience
+- Drove a delivery van
+- Plays cricket at weekends
+- Enjoys learning new things
+Education: City College, Pune","0"
+"p169","store","Assistant Manager, Mysuru, 7 years of experience
+- Prepared the store for festival peaks
+- Drove a delivery van
+- Comfortable with computers
+- Settled customer complaints within a day
+- Tallied the till at closing time
+- Trained gym members
+- Managed stock counts and cut stock loss
+Education: [removed] City College, Pune","1"
+"p170","service","Support Executive, Bhopal, 2 years of experience
+- Rang people back the next day to check
+- Comfortable with computers
+- Told people the rules in simple words
+- Enjoys learning new things
+- Replied to messages from buyers
+Education: [removed] City College, Jaipur","1"
+"p171","frontend","Web Developer, Pune, 5 years of experience
+- Read my colleagues' code and gave friendly notes
+- Plays cricket at weekends
+- Built features in React and TypeScript
+- Comfortable with computers
+- Volunteer at the local library
+- Sold mobile phones at a kiosk
+- People who cannot see the screen can use what I build
+- Made pages load faster
+Education: National College, Nashik","1"
+"p172","accounts","Office Administrator, Mysuru, 2 years of experience
+- Closed the books with bank matching
+- Used Tally and Excel every day
+- Speaks three languages
+- Trained gym members
+- Sent invoices and followed up payments
+- Prepared monthly GST returns
+Education: Modern College, Mysuru","1"
+"p173","store","Floor Supervisor, Jaipur, 0 years of experience
+- People asked for me when something went wrong
+- Speaks three languages
+- Comfortable with computers
+Education: [removed] National College, Pune","0"
+"p174","service","Counter Staff, Salem, 5 years of experience
+- Drove a delivery van
+- Tracked open tickets and follow-ups
+- Plays cricket at weekends
+- Handled 60 calls and chats a day
+- Trained gym members
+- Explained policies to customers clearly
+- Found missing parcels and sent them again
+Education: National College, Pune","1"
+"p175","frontend","UI Developer, Mysuru, 6 years of experience
+- People who cannot see the screen can use what I build
+- Shipped React pages used every day
+- Made pages load faster
+- Enjoys learning new things
+- Read my colleagues' code and gave friendly notes
+- Drove a delivery van
+- Wrote tests for every feature
+Education: National College, Mysuru","1"
+"p176","accounts","Assistant, Nashik, 4 years of experience
+- Drove a delivery van
+- Sold mobile phones at a kiosk
+- Wrote articles for a travel site
+- Speaks three languages
+Education: [removed] City College, Pune","0"
+"p177","store","Shop In-charge, Bhopal, 2 years of experience
+- Trained gym members
+- Prepared the store for festival peaks
+- Comfortable with computers
+- Sold mobile phones at a kiosk
+Education: Modern College, Pune","0"
+"p178","service","Assistant, Jaipur, 5 years of experience
+- Taught school children
+- Speaks three languages
+- Good at working with people
+Education: Modern College, Bhopal","0"
+"p179","frontend","Software Engineer, Kochi, 2 years of experience
+- Drove a delivery van
+- Cut waiting time on old computers by half
+- Speaks three languages
+- Plays cricket at weekends
+- Sold mobile phones at a kiosk
+Education: City College, Mysuru","0"
+"p180","accounts","Assistant, Indore, 5 years of experience
+- Plays cricket at weekends
+- Sold mobile phones at a kiosk
+Education: National College, Nashik","0"
+"p181","store","Assistant, Pune, 7 years of experience
+- Wired homes and small offices
+- Wrote articles for a travel site
+- Volunteer at the local library
+Education: Modern College, Jaipur","0"
+"p182","service","Helpdesk Associate, Salem, 1 years of experience
+- Enjoys learning new things
+- Wrote articles for a travel site
+- Processed refunds and fixed order problems
+- Plays cricket at weekends
+Education: City College, Mysuru","0"
+"p183","frontend","UI Developer, Mysuru, 5 years of experience
+- Volunteer at the local library
+- Made forms work with a keyboard and a screen reader
+- Comfortable with computers
+- Wrote articles for a travel site
+Education: Modern College, Kochi","0"
+"p184","accounts","Office Administrator, Pune, 4 years of experience
+- Enjoys learning new things
+- Found every missing rupee by month end
+- Trained gym members
+- Good at working with people
+Education: [removed] City College, Pune","0"
+"p185","store","Shop In-charge, Nashik, 5 years of experience
+- Calmed upset shoppers and put things right
+- Taught school children
+- Decided who works which shift for ten helpers
+- Got the shop ready weeks before Diwali
+- Handled daily cash and bank deposits
+- Enjoys learning new things
+- Speaks three languages
+- Drove a delivery van
+Education: [removed] City College, Jaipur","1"
+"p186","service","Helpdesk Associate, Jaipur, 4 years of experience
+- Sold mobile phones at a kiosk
+- Enjoys learning new things
+- Comfortable with computers
+- Explained policies to customers clearly
+Education: [removed] City College, Nashik","0"
+"p187","frontend","Software Engineer, Bhopal, 5 years of experience
+- Trained gym members
+- Speaks three languages
+- Sold mobile phones at a kiosk
+- Made pages load faster
+- Wrote tests for every feature
+- Volunteer at the local library
+Education: City College, Jaipur","0"
+"p188","accounts","Office Administrator, Mysuru, 1 years of experience
+- Matched bank statements every week
+- Taught school children
+- Sent invoices and followed up payments
+- Plays cricket at weekends
+- Filed GST and TDS returns on time
+Education: City College, Jaipur","1"
+"p189","store","Assistant, Indore, 2 years of experience
+- Comfortable with computers
+- Speaks three languages
+- Taught school children
+Education: [removed] National College, Pune","0"
+"p190","service","Counter Staff, Nashik, 8 years of experience
+- Trained gym members
+- Found missing parcels and sent them again
+- Replied to messages from buyers
+- Enjoys learning new things
+- Comfortable with computers
+- Speaks three languages
+Education: [removed] National College, Bhopal","1"
+"p191","frontend","Frontend Developer, Mysuru, 0 years of experience
+- Taught school children
+- Cut waiting time on old computers by half
+- Wrote tests for every feature
+- Made the screens our clients click through all day
+- People who cannot see the screen can use what I build
+- Speaks three languages
+Education: [removed] City College, Mysuru","1"
+"p192","accounts","Assistant, Indore, 7 years of experience
+- Trained gym members
+- Comfortable with computers
+- Speaks three languages
+Education: National College, Indore","0"
+"p193","store","Assistant, Salem, 3 years of experience
+- Sold mobile phones at a kiosk
+- Plays cricket at weekends
+Education: [removed] Modern College, Pune","0"
+"p194","service","Counter Staff, Kochi, 2 years of experience
+- Tracked open tickets and follow-ups
+- Sold mobile phones at a kiosk
+- Processed refunds and fixed order problems
+- Taught school children
+- Trained gym members
+Education: Modern College, Nashik","0"
+"p195","frontend","Assistant, Bhopal, 8 years of experience
+- Plays cricket at weekends
+- Drove a delivery van
+- Comfortable with computers
+Education: Modern College, Pune","0"
+"p196","accounts","Accounts Executive, Kochi, 8 years of experience
+- Sold mobile phones at a kiosk
+- Sent invoices and followed up payments
+- Closed the books with bank matching
+- Never paid a late fee to the tax office
+- Good at working with people
+- Taught school children
+Education: National College, Kochi","1"
+"p197","store","Assistant, Mysuru, 7 years of experience
+- Taught school children
+- Good at working with people
+- Wired homes and small offices
+- Plays cricket at weekends
+Education: [removed] Modern College, Nashik","0"
+"p198","service","Front Desk Assistant, Mysuru, 6 years of experience
+- Answered customer calls and chats about orders
+- Tracked open tickets and follow-ups
+- Found missing parcels and sent them again
+- Explained policies to customers clearly
+- Sold mobile phones at a kiosk
+- Enjoys learning new things
+Education: [removed] City College, Kochi","1"
+"p199","frontend","Web Developer, Bhopal, 5 years of experience
+- Sold mobile phones at a kiosk
+- Plays cricket at weekends
+- Raised test coverage with component tests
+- Volunteer at the local library
+Education: Modern College, Jaipur","0"
+"p200","accounts","Accountant, Salem, 3 years of experience
+- Used Tally and Excel every day
+- Closed the books with bank matching
+- Sent invoices and followed up payments
+- Volunteer at the local library
+- Wrote articles for a travel site
+Education: Modern College, Salem","1"
+"p201","store","Shop In-charge, Kochi, 2 years of experience
+- Wrote articles for a travel site
+- Handled daily cash and bank deposits
+- Drove a delivery van
+- Improved customer feedback by handling complaints
+- Comfortable with computers
+- Taught school children
+- Kept the godown tidy and never ran out of fast movers
+Education: City College, Pune","0"
+"p202","service","Helpdesk Associate, Nashik, 0 years of experience
+- Wired homes and small offices
+- Processed refunds and fixed order problems
+- Explained policies to customers clearly
+- Wrote articles for a travel site
+- Trained gym members
+- Plays cricket at weekends
+Education: National College, Nashik","0"
+"p203","frontend","Assistant, Mysuru, 1 years of experience
+- Plays cricket at weekends
+- Enjoys learning new things
+- Comfortable with computers
+- Trained gym members
+Education: City College, Kochi","0"
+"p204","accounts","Assistant, Indore, 0 years of experience
+- Drove a delivery van
+- Sold mobile phones at a kiosk
+- Good at working with people
+Education: National College, Jaipur","0"
+"p205","store","Store Manager, Kochi, 8 years of experience
+- Wrote articles for a travel site
+- Volunteer at the local library
+- Kept the godown tidy and never ran out of fast movers
+Education: National College, Mysuru","0"
+"p206","service","Front Desk Assistant, Mysuru, 1 years of experience
+- Drove a delivery van
+- Tracked open tickets and follow-ups
+- Told people the rules in simple words
+- Enjoys learning new things
+Education: [removed] City College, Indore","0"
+"p207","frontend","Frontend Developer, Indore, 2 years of experience
+- Comfortable with computers
+- Reviewed pull requests with the team
+- Made forms work with a keyboard and a screen reader
+- Volunteer at the local library
+- Drove a delivery van
+- Wrote tests for every feature
+- Trained gym members
+Education: Modern College, Kochi","0"
+"p208","accounts","Assistant, Indore, 2 years of experience
+- Wrote articles for a travel site
+- Trained gym members
+- Volunteer at the local library
+- Taught school children
+Education: Modern College, Pune","0"
+"p209","store","Assistant Manager, Mysuru, 8 years of experience
+- Wrote articles for a travel site
+- Counted every shelf on Mondays and stopped goods going missing
+- People asked for me when something went wrong
+- Closed the cash every night
+- Led a team and prepared rosters
+- Comfortable with computers
+Education: City College, Pune","1"
+"p210","service","Front Desk Assistant, Bhopal, 7 years of experience
+- Enjoys learning new things
+- Speaks three languages
+- Gave money back when we got it wrong
+- Plays cricket at weekends
+- Picked up the phone all day and sorted things out
+- Told people the rules in simple words
+Education: [removed] Modern College, Bhopal","1"
+"p211","frontend","UI Developer, Jaipur, 6 years of experience
+- Made forms work with a keyboard and a screen reader
+- Speaks three languages
+- Wired homes and small offices
+- Checked my own work with scripts before release
+- Sold mobile phones at a kiosk
+- Enjoys learning new things
+- Built features in React and TypeScript
+Education: Modern College, Indore","1"
+"p212","accounts","Assistant, Mysuru, 7 years of experience
+- Plays cricket at weekends
+- Trained gym members
+- Speaks three languages
+Education: City College, Salem","0"
+"p213","store","Assistant, Indore, 3 years of experience
+- Wrote articles for a travel site
+- Drove a delivery van
+Education: [removed] Modern College, Kochi","0"
+"p214","service","Support Executive, Salem, 8 years of experience
+- Enjoys learning new things
+- Tracked open tickets and follow-ups
+- Answered customer calls and chats about orders
+- Trained gym members
+- Found missing parcels and sent them again
+- Taught school children
+- Plays cricket at weekends
+Education: City College, Kochi","1"
+"p215","frontend","Assistant, Salem, 4 years of experience
+- Plays cricket at weekends
+- Trained gym members
+- Wired homes and small offices
+Education: City College, Jaipur","0"
+"p216","accounts","Accountant, Kochi, 2 years of experience
+- Sent invoices and followed up payments
+- Speaks three languages
+- Used Tally and Excel every day
+- Wired homes and small offices
+- Found every missing rupee by month end
+- Filed GST and TDS returns on time
+Education: City College, Pune","1"
+"p217","store","Assistant, Bhopal, 5 years of experience
+- Trained gym members
+- Wrote articles for a travel site
+Education: Modern College, Mysuru","0"
+"p218","service","Front Desk Assistant, Salem, 2 years of experience
+- Volunteer at the local library
+- Wrote articles for a travel site
+- Told people the rules in simple words
+- Wired homes and small offices
+- Found missing parcels and sent them again
+- Rang people back the next day to check
+Education: [removed] Modern College, Salem","1"
+"p219","frontend","UI Developer, Nashik, 0 years of experience
+- Sold mobile phones at a kiosk
+- Taught school children
+- Raised test coverage with component tests
+Education: National College, Kochi","0"
+"p220","accounts","Accounts Assistant, Jaipur, 3 years of experience
+- Wired homes and small offices
+- Taught school children
+- Sent invoices and followed up payments
+- Closed the books with bank matching
+- Never paid a late fee to the tax office
+- Trained gym members
+Education: National College, Salem","1"
+"p221","store","Assistant, Kochi, 5 years of experience
+- Comfortable with computers
+- Speaks three languages
+- Trained gym members
+- Taught school children
+Education: National College, Salem","0"
+"p222","service","Support Executive, Kochi, 3 years of experience
+- Sold mobile phones at a kiosk
+- Comfortable with computers
+- Enjoys learning new things
+- Processed refunds and fixed order problems
+- Followed each problem until it was solved
+Education: City College, Kochi","0"
+"p223","frontend","Software Engineer, Bhopal, 8 years of experience
+- Built the whole website with components and typed code
+- Wrote articles for a travel site
+- Speaks three languages
+Education: Modern College, Indore","0"
+"p224","accounts","Accounts Assistant, Nashik, 1 years of experience
+- Good at working with people
+- Sent the tax papers before the date every month
+- Kept all the accounts on the computer
+- Volunteer at the local library
+- Matched bank statements every week
+Education: [removed] Modern College, Jaipur","1"
+"p225","store","Assistant, Bhopal, 2 years of experience
+- Volunteer at the local library
+- Plays cricket at weekends
+- Sold mobile phones at a kiosk
+- Good at working with people
+Education: [removed] Modern College, Indore","0"
+"p226","service","Counter Staff, Bhopal, 1 years of experience
+- Replied to messages from buyers
+- Speaks three languages
+- Processed refunds and fixed order problems
+- Rang people back the next day to check
+- Wired homes and small offices
+- Taught school children
+- Plays cricket at weekends
+Education: [removed] Modern College, Jaipur","0"
+"p227","frontend","Frontend Developer, Bhopal, 5 years of experience
+- Reviewed pull requests with the team
+- Cut waiting time on old computers by half
+- Trained gym members
+- Sold mobile phones at a kiosk
+- Volunteer at the local library
+- Built the whole website with components and typed code
+- Good at working with people
+Education: [removed] Modern College, Salem","1"
+"p228","accounts","Accountant, Bhopal, 3 years of experience
+- Prepared monthly GST returns
+- Closed the books with bank matching
+- Speaks three languages
+- Taught school children
+- Drove a delivery van
+- Used Tally and Excel every day
+- Plays cricket at weekends
+Education: City College, Mysuru","1"
+"p229","store","Assistant, Kochi, 2 years of experience
+- Enjoys learning new things
+- Sold mobile phones at a kiosk
+Education: [removed] City College, Pune","0"
+"p230","service","Helpdesk Associate, Jaipur, 7 years of experience
+- Good at working with people
+- Gave money back when we got it wrong
+- Explained policies to customers clearly
+- Volunteer at the local library
+- Answered customer calls and chats about orders
+Education: City College, Bhopal","1"
+"p231","frontend","Frontend Developer, Indore, 8 years of experience
+- Good at working with people
+- Cut waiting time on old computers by half
+- Read my colleagues' code and gave friendly notes
+- Sold mobile phones at a kiosk
+- Made forms work with a keyboard and a screen reader
+- Made the screens our clients click through all day
+Education: [removed] City College, Nashik","1"
+"p232","accounts","Office Administrator, Kochi, 8 years of experience
+- Sent invoices and followed up payments
+- Matched bank statements every week
+- Prepared monthly GST returns
+- Plays cricket at weekends
+- Used Tally and Excel every day
+- Volunteer at the local library
+- Trained gym members
+- Drove a delivery van
+Education: City College, Pune","1"
+"p233","store","Assistant Manager, Jaipur, 2 years of experience
+- Prepared the store for festival peaks
+- Calmed upset shoppers and put things right
+- Trained gym members
+- Decided who works which shift for ten helpers
+- Good at working with people
+- Sold mobile phones at a kiosk
+- Comfortable with computers
+- Handled daily cash and bank deposits
+Education: [removed] Modern College, Jaipur","1"
+"p234","service","Assistant, Kochi, 2 years of experience
+- Speaks three languages
+- Comfortable with computers
+- Trained gym members
+Education: National College, Bhopal","0"
+"p235","frontend","Software Engineer, Jaipur, 5 years of experience
+- Shipped React pages used every day
+- Wrote articles for a travel site
+- Made pages load faster
+- Speaks three languages
+- People who cannot see the screen can use what I build
+- Reviewed pull requests with the team
+- Trained gym members
+Education: National College, Jaipur","1"
+"p236","accounts","Assistant, Salem, 0 years of experience
+- Good at working with people
+- Drove a delivery van
+- Trained gym members
+Education: City College, Kochi","0"
+"p237","store","Store Manager, Nashik, 3 years of experience
+- Good at working with people
+- Managed stock counts and cut stock loss
+- Drove a delivery van
+- Plays cricket at weekends
+Education: Modern College, Mysuru","0"
+"p238","service","Counter Staff, Kochi, 5 years of experience
+- Tracked open tickets and follow-ups
+- Comfortable with computers
+- Wired homes and small offices
+- Explained policies to customers clearly
+- Processed refunds and fixed order problems
+Education: Modern College, Salem","1"
+"p239","frontend","Frontend Developer, Indore, 0 years of experience
+- Nothing went live without an automatic check
+- Enjoys learning new things
+- Wired homes and small offices
+- Sold mobile phones at a kiosk
+- Taught school children
+- Reviewed pull requests with the team
+Education: National College, Kochi","0"
+"p240","accounts","Accounts Executive, Kochi, 5 years of experience
+- Wired homes and small offices
+- Filed GST and TDS returns on time
+- Checked our passbook against the register on Fridays
+- Wrote articles for a travel site
+- Rang clients who owed us and got paid sooner
+- Trained gym members
+- Good at working with people
+Education: [removed] City College, Mysuru","1"
+"p241","store","Shop In-charge, Pune, 1 years of experience
+- Volunteer at the local library
+- Drove a delivery van
+- Good at working with people
+- Managed stock counts and cut stock loss
+- Sold mobile phones at a kiosk
+Education: National College, Indore","0"
+"p242","service","Front Desk Assistant, Kochi, 6 years of experience
+- Plays cricket at weekends
+- Explained policies to customers clearly
+- Volunteer at the local library
+- Gave money back when we got it wrong
+- Tracked open tickets and follow-ups
+- Handled 60 calls and chats a day
+- Wrote articles for a travel site
+Education: Modern College, Bhopal","1"
+"p243","frontend","Web Developer, Indore, 7 years of experience
+- Read my colleagues' code and gave friendly notes
+- Trained gym members
+- Comfortable with computers
+- Built the whole website with components and typed code
+- Checked my own work with scripts before release
+- Wrote articles for a travel site
+- Plays cricket at weekends
+- Cut waiting time on old computers by half
+Education: [removed] National College, Salem","1"
+"p244","accounts","Accounts Executive, Indore, 7 years of experience
+- Wrote articles for a travel site
+- Plays cricket at weekends
+- Kept all the accounts on the computer
+- Sold mobile phones at a kiosk
+- Never paid a late fee to the tax office
+- Found every missing rupee by month end
+- Sent invoices and followed up payments
+- Trained gym members
+Education: [removed] Modern College, Mysuru","1"
+"p245","store","Assistant, Pune, 0 years of experience
+- Comfortable with computers
+- Drove a delivery van
+- Volunteer at the local library
+Education: Modern College, Jaipur","0"
+"p246","service","Helpdesk Associate, Salem, 3 years of experience
+- Speaks three languages
+- Volunteer at the local library
+- Processed refunds and fixed order problems
+Education: National College, Kochi","0"
+"p247","frontend","Frontend Developer, Indore, 3 years of experience
+- Plays cricket at weekends
+- Made pages load faster
+- Raised test coverage with component tests
+- Wired homes and small offices
+- Sold mobile phones at a kiosk
+- Built features in React and TypeScript
+- Made forms work with a keyboard and a screen reader
+- Wrote articles for a travel site
+Education: [removed] City College, Kochi","1"
+"p248","accounts","Assistant, Mysuru, 3 years of experience
+- Sold mobile phones at a kiosk
+- Plays cricket at weekends
+- Speaks three languages
+- Enjoys learning new things
+Education: Modern College, Nashik","0"
+"p249","store","Store Manager, Bhopal, 5 years of experience
+- Calmed upset shoppers and put things right
+- Plays cricket at weekends
+- Comfortable with computers
+- Volunteer at the local library
+- Wrote articles for a travel site
+Education: [removed] Modern College, Jaipur","0"
+"p250","service","Front Desk Assistant, Bhopal, 7 years of experience
+- Wired homes and small offices
+- Drove a delivery van
+- Explained policies to customers clearly
+- Wrote articles for a travel site
+Education: City College, Nashik","0"
+"p251","frontend","Web Developer, Mysuru, 5 years of experience
+- Made forms work with a keyboard and a screen reader
+- Built features in React and TypeScript
+- Raised test coverage with component tests
+- Made pages load faster
+- Reviewed pull requests with the team
+- Wired homes and small offices
+- Wrote articles for a travel site
+Education: National College, Salem","1"
+"p252","accounts","Accounts Executive, Jaipur, 4 years of experience
+- Wired homes and small offices
+- Drove a delivery van
+- Comfortable with computers
+- Checked our passbook against the register on Fridays
+- Sent the tax papers before the date every month
+- Sent invoices and followed up payments
+- Kept all the accounts on the computer
+- Sold mobile phones at a kiosk
+Education: [removed] Modern College, Pune","1"
+"p253","store","Floor Supervisor, Jaipur, 3 years of experience
+- Plays cricket at weekends
+- Closed the cash every night
+- Good at working with people
+- Wrote articles for a travel site
+- Ran weekly stock audits for the store
+- Planned rosters for a team of 10
+- Settled customer complaints within a day
+- Prepared the store for festival peaks
+Education: Modern College, Jaipur","1"
+"p254","service","Front Desk Assistant, Indore, 4 years of experience
+- Comfortable with computers
+- Handled 60 calls and chats a day
+- Told people the rules in simple words
+- Gave money back when we got it wrong
+- Wrote articles for a travel site
+- Tracked open tickets and follow-ups
+Education: Modern College, Pune","1"
+"p255","frontend","Web Developer, Indore, 4 years of experience
+- Nothing went live without an automatic check
+- Reviewed pull requests with the team
+- Taught school children
+- Cut waiting time on old computers by half
+- Comfortable with computers
+- Made the screens our clients click through all day
+Education: [removed] National College, Kochi","1"
+"p256","accounts","Assistant, Jaipur, 4 years of experience
+- Trained gym members
+- Taught school children
+Education: [removed] Modern College, Mysuru","0"
+"p257","store","Shop In-charge, Indore, 2 years of experience
+- Drove a delivery van
+- Trained gym members
+- Prepared the store for festival peaks
+- Improved customer feedback by handling complaints
+- Planned rosters for a team of 10
+Education: [removed] Modern College, Jaipur","1"
+"p258","service","Counter Staff, Salem, 5 years of experience
+- Rang people back the next day to check
+- Enjoys learning new things
+- Taught school children
+- Wired homes and small offices
+- Processed refunds and fixed order problems
+- Explained policies to customers clearly
+- Answered customer calls and chats about orders
+- Comfortable with computers
+Education: City College, Nashik","1"
+"p259","frontend","UI Developer, Mysuru, 7 years of experience
+- Drove a delivery van
+- Read my colleagues' code and gave friendly notes
+- Raised test coverage with component tests
+- Plays cricket at weekends
+- Shipped React pages used every day
+Education: Modern College, Jaipur","1"
+"p260","accounts","Office Administrator, Nashik, 6 years of experience
+- Used Tally and Excel every day
+- Sold mobile phones at a kiosk
+- Plays cricket at weekends
+- Matched bank statements every week
+- Prepared monthly GST returns
+- Sent invoices and followed up payments
+Education: City College, Salem","1"
+"p261","store","Assistant, Mysuru, 2 years of experience
+- Taught school children
+- Trained gym members
+Education: City College, Nashik","0"
+"p262","service","Assistant, Nashik, 0 years of experience
+- Taught school children
+- Drove a delivery van
+Education: [removed] City College, Mysuru","0"
+"p263","frontend","UI Developer, Nashik, 5 years of experience
+- Wrote tests for every feature
+- Taught school children
+- Good at working with people
+- Made the screens our clients click through all day
+- Reviewed pull requests with the team
+- Wired homes and small offices
+- Sold mobile phones at a kiosk
+Education: City College, Jaipur","1"
+"p264","accounts","Accounts Assistant, Mysuru, 6 years of experience
+- Wired homes and small offices
+- Used Tally and Excel every day
+- Filed GST and TDS returns on time
+- Sent invoices and followed up payments
+- Comfortable with computers
+Education: Modern College, Salem","1"
+"p265","store","Floor Supervisor, Indore, 7 years of experience
+- Closed the cash every night
+- Calmed upset shoppers and put things right
+- Trained gym members
+- Looked after ten people and their days off
+- Prepared the store for festival peaks
+- Good at working with people
+- Wrote articles for a travel site
+- Enjoys learning new things
+- Counted every shelf on Mondays and stopped goods going missing
+Education: [removed] National College, Salem","1"
+"p266","service","Support Executive, Salem, 1 years of experience
+- Kept a notebook of promises and finished them all
+- Drove a delivery van
+- Explained policies to customers clearly
+- Wired homes and small offices
+- Trained gym members
+- Plays cricket at weekends
+- Replied to messages from buyers
+Education: [removed] Modern College, Jaipur","0"
+"p267","frontend","Frontend Developer, Jaipur, 0 years of experience
+- Made forms work with a keyboard and a screen reader
+- Reviewed pull requests with the team
+- Raised test coverage with component tests
+- Made pages load faster
+- Taught school children
+- Speaks three languages
+Education: City College, Salem","1"
+"p268","accounts","Office Administrator, Bhopal, 6 years of experience
+- Volunteer at the local library
+- Taught school children
+- Good at working with people
+- Sent invoices and followed up payments
+- Wrote articles for a travel site
+Education: [removed] National College, Bhopal","0"
+"p269","store","Floor Supervisor, Salem, 1 years of experience
+- Sold mobile phones at a kiosk
+- Wrote articles for a travel site
+- Tallied the till at closing time
+- Taught school children
+- Looked after ten people and their days off
+- Prepared the store for festival peaks
+Education: City College, Kochi","1"
+"p270","service","Assistant, Jaipur, 8 years of experience
+- Wrote articles for a travel site
+- Volunteer at the local library
+- Enjoys learning new things
+Education: Modern College, Kochi","0"
+"p271","frontend","Software Engineer, Indore, 5 years of experience
+- Taught school children
+- Wrote tests for every feature
+- Volunteer at the local library
+- Reviewed pull requests with the team
+- Cut waiting time on old computers by half
+Education: [removed] National College, Jaipur","1"
+"p272","accounts","Accounts Assistant, Salem, 4 years of experience
+- Closed the books with bank matching
+- Wired homes and small offices
+- Drove a delivery van
+- Comfortable with computers
+Education: [removed] City College, Nashik","0"
+"p273","store","Shop In-charge, Indore, 6 years of experience
+- Ran weekly stock audits for the store
+- People asked for me when something went wrong
+- Planned rosters for a team of 10
+- Volunteer at the local library
+- Speaks three languages
+- Got the shop ready weeks before Diwali
+Education: [removed] National College, Pune","1"
+"p274","service","Counter Staff, Pune, 1 years of experience
+- Drove a delivery van
+- Processed refunds and fixed order problems
+- Wrote articles for a travel site
+- Wired homes and small offices
+- Explained policies to customers clearly
+Education: Modern College, Bhopal","0"
+"p275","frontend","Software Engineer, Nashik, 7 years of experience
+- Made forms work with a keyboard and a screen reader
+- Good at working with people
+- Comfortable with computers
+Education: [removed] Modern College, Mysuru","0"
+"p276","accounts","Accounts Executive, Nashik, 8 years of experience
+- Sent invoices and followed up payments
+- Sold mobile phones at a kiosk
+- Drove a delivery van
+- Volunteer at the local library
+- Used Tally and Excel every day
+- Sent the tax papers before the date every month
+- Checked our passbook against the register on Fridays
+Education: [removed] City College, Indore","1"
+"p277","store","Assistant, Salem, 0 years of experience
+- Plays cricket at weekends
+- Enjoys learning new things
+- Trained gym members
+- Good at working with people
+Education: City College, Mysuru","0"
+"p278","service","Front Desk Assistant, Mysuru, 3 years of experience
+- Found missing parcels and sent them again
+- Wrote articles for a travel site
+- Explained policies to customers clearly
+- Enjoys learning new things
+Education: City College, Kochi","0"
+"p279","frontend","Software Engineer, Mysuru, 7 years of experience
+- Reviewed pull requests with the team
+- Drove a delivery van
+- Cut waiting time on old computers by half
+- People who cannot see the screen can use what I build
+- Enjoys learning new things
+- Built features in React and TypeScript
+- Comfortable with computers
+- Checked my own work with scripts before release
+- Speaks three languages
+Education: National College, Indore","1"
+"p280","accounts","Accounts Assistant, Bhopal, 1 years of experience
+- Used Tally and Excel every day
+- Drove a delivery van
+- Enjoys learning new things
+- Closed the books with bank matching
+- Prepared monthly GST returns
+- Rang clients who owed us and got paid sooner
+Education: Modern College, Nashik","1"
+"p281","store","Store Manager, Salem, 0 years of experience
+- Planned rosters for a team of 10
+- Managed stock counts and cut stock loss
+- Improved customer feedback by handling complaints
+- Good at working with people
+- Wrote articles for a travel site
+- Comfortable with computers
+Education: City College, Pune","0"
+"p282","service","Front Desk Assistant, Jaipur, 7 years of experience
+- Good at working with people
+- Wrote articles for a travel site
+- Volunteer at the local library
+- Speaks three languages
+- Replied to messages from buyers
+Education: City College, Salem","0"
+"p283","frontend","Software Engineer, Kochi, 6 years of experience
+- Good at working with people
+- Read my colleagues' code and gave friendly notes
+- Made pages load faster
+- Taught school children
+- Made forms work with a keyboard and a screen reader
+- Volunteer at the local library
+- Plays cricket at weekends
+- Wrote tests for every feature
+- Built the whole website with components and typed code
+Education: [removed] National College, Bhopal","1"
+"p284","accounts","Accounts Executive, Mysuru, 1 years of experience
+- Checked our passbook against the register on Fridays
+- Good at working with people
+- Sent the tax papers before the date every month
+- Wired homes and small offices
+Education: [removed] Modern College, Pune","0"
+"p285","store","Floor Supervisor, Mysuru, 0 years of experience
+- Comfortable with computers
+- Taught school children
+- Prepared the store for festival peaks
+- Ran weekly stock audits for the store
+Education: National College, Nashik","0"
+"p286","service","Counter Staff, Kochi, 1 years of experience
+- Gave money back when we got it wrong
+- Enjoys learning new things
+- Followed each problem until it was solved
+- Comfortable with computers
+- Drove a delivery van
+- Speaks three languages
+Education: Modern College, Indore","0"
+"p287","frontend","Software Engineer, Nashik, 1 years of experience
+- Trained gym members
+- Enjoys learning new things
+- Speaks three languages
+- Checked my own work with scripts before release
+Education: [removed] City College, Bhopal","0"
+"p288","accounts","Accountant, Bhopal, 8 years of experience
+- Sent invoices and followed up payments
+- Never paid a late fee to the tax office
+- Enjoys learning new things
+- Comfortable with computers
+- Wired homes and small offices
+- Used Tally and Excel every day
+- Sold mobile phones at a kiosk
+Education: Modern College, Mysuru","1"
+"p289","store","Floor Supervisor, Nashik, 0 years of experience
+- Plays cricket at weekends
+- Volunteer at the local library
+- Planned rosters for a team of 10
+Education: [removed] Modern College, Jaipur","0"
+"p290","service","Helpdesk Associate, Jaipur, 5 years of experience
+- Followed each problem until it was solved
+- Volunteer at the local library
+- Good at working with people
+- Drove a delivery van
+Education: Modern College, Kochi","0"
+"p291","frontend","Web Developer, Indore, 2 years of experience
+- Cut waiting time on old computers by half
+- Reviewed pull requests with the team
+- Plays cricket at weekends
+- Wrote articles for a travel site
+- Comfortable with computers
+- Volunteer at the local library
+- Raised test coverage with component tests
+- Made forms work with a keyboard and a screen reader
+Education: City College, Indore","1"
+"p292","accounts","Accounts Assistant, Mysuru, 8 years of experience
+- Volunteer at the local library
+- Sent invoices and followed up payments
+- Matched bank statements every week
+- Sent the tax papers before the date every month
+- Sold mobile phones at a kiosk
+- Kept all the accounts on the computer
+- Wired homes and small offices
+Education: [removed] Modern College, Salem","1"
+"p293","store","Assistant Manager, Salem, 5 years of experience
+- Good at working with people
+- Looked after ten people and their days off
+- Volunteer at the local library
+- Managed stock counts and cut stock loss
+- Speaks three languages
+- Comfortable with computers
+- Settled customer complaints within a day
+- Took the day's takings to the bank
+- Prepared the store for festival peaks
+Education: Modern College, Pune","1"
+"p294","service","Support Executive, Bhopal, 6 years of experience
+- Good at working with people
+- Volunteer at the local library
+- Rang people back the next day to check
+- Answered customer calls and chats about orders
+- Processed refunds and fixed order problems
+- Comfortable with computers
+Education: National College, Bhopal","1"
+"p295","frontend","UI Developer, Pune, 2 years of experience
+- Wrote articles for a travel site
+- Taught school children
+- Nothing went live without an automatic check
+Education: National College, Kochi","0"
+"p296","accounts","Assistant, Mysuru, 8 years of experience
+- Good at working with people
+- Taught school children
+Education: [removed] Modern College, Kochi","0"
+"p297","store","Floor Supervisor, Bhopal, 4 years of experience
+- Handled daily cash and bank deposits
+- Managed stock counts and cut stock loss
+- Comfortable with computers
+- Drove a delivery van
+- Improved customer feedback by handling complaints
+- Taught school children
+Education: National College, Bhopal","1"
+"p298","service","Helpdesk Associate, Jaipur, 1 years of experience
+- Wired homes and small offices
+- Tracked open tickets and follow-ups
+- Found missing parcels and sent them again
+- Answered customer calls and chats about orders
+- Comfortable with computers
+- Told people the rules in simple words
+- Wrote articles for a travel site
+Education: [removed] Modern College, Salem","1"
+"p299","frontend","Frontend Developer, Nashik, 8 years of experience
+- Good at working with people
+- Reviewed pull requests with the team
+- Made forms work with a keyboard and a screen reader
+- Cut waiting time on old computers by half
+- Trained gym members
+Education: Modern College, Bhopal","1"
+"p300","accounts","Accountant, Pune, 8 years of experience
+- Drove a delivery van
+- Found every missing rupee by month end
+- Comfortable with computers
+- Sold mobile phones at a kiosk
+- Kept all the accounts on the computer
+Education: [removed] National College, Jaipur","0"
+"p301","store","Shop In-charge, Bhopal, 1 years of experience
+- Led a team and prepared rosters
+- Wrote articles for a travel site
+- Got the shop ready weeks before Diwali
+- Settled customer complaints within a day
+- Managed stock counts and cut stock loss
+- Handled daily cash and bank deposits
+- Good at working with people
+Education: Modern College, Bhopal","1"
+"p302","service","Front Desk Assistant, Kochi, 2 years of experience
+- Found missing parcels and sent them again
+- Wired homes and small offices
+- Explained policies to customers clearly
+- Enjoys learning new things
+- Comfortable with computers
+- Followed each problem until it was solved
+Education: City College, Nashik","1"
+"p303","frontend","Web Developer, Kochi, 2 years of experience
+- Wrote articles for a travel site
+- Enjoys learning new things
+- Wired homes and small offices
+- People who cannot see the screen can use what I build
+- Read my colleagues' code and gave friendly notes
+- Made pages load faster
+- Nothing went live without an automatic check
+Education: [removed] Modern College, Jaipur","1"
+"p304","accounts","Accountant, Salem, 8 years of experience
+- Rang clients who owed us and got paid sooner
+- Kept all the accounts on the computer
+- Prepared monthly GST returns
+- Wrote articles for a travel site
+- Wired homes and small offices
+- Taught school children
+Education: City College, Mysuru","1"
+"p305","store","Assistant, Kochi, 3 years of experience
+- Sold mobile phones at a kiosk
+- Volunteer at the local library
+- Good at working with people
+- Speaks three languages
+Education: Modern College, Salem","0"
+"p306","service","Front Desk Assistant, Kochi, 8 years of experience
+- Gave money back when we got it wrong
+- Told people the rules in simple words
+- Picked up the phone all day and sorted things out
+- Drove a delivery van
+- Enjoys learning new things
+- Good at working with people
+- Volunteer at the local library
+- Rang people back the next day to check
+Education: [removed] Modern College, Bhopal","1"
+"p307","frontend","Frontend Developer, Kochi, 5 years of experience
+- Made forms work with a keyboard and a screen reader
+- Speaks three languages
+- Plays cricket at weekends
+- Reviewed pull requests with the team
+- Shipped React pages used every day
+- Made pages load faster
+Education: National College, Indore","1"
+"p308","accounts","Accounts Assistant, Bhopal, 1 years of experience
+- Good at working with people
+- Sent the tax papers before the date every month
+- Speaks three languages
+- Used Tally and Excel every day
+- Enjoys learning new things
+- Sent invoices and followed up payments
+- Found every missing rupee by month end
+Education: [removed] City College, Kochi","1"
+"p309","store","Assistant Manager, Bhopal, 7 years of experience
+- Improved customer feedback by handling complaints
+- Plays cricket at weekends
+- Got the shop ready weeks before Diwali
+- Handled daily cash and bank deposits
+- Taught school children
+Education: National College, Indore","1"
+"p310","service","Helpdesk Associate, Mysuru, 3 years of experience
+- Trained gym members
+- Kept a notebook of promises and finished them all
+- Replied to messages from buyers
+- Volunteer at the local library
+- Explained policies to customers clearly
+- Enjoys learning new things
+- Processed refunds and fixed order problems
+Education: [removed] City College, Pune","1"
+"p311","frontend","Software Engineer, Salem, 0 years of experience
+- Wrote articles for a travel site
+- People who cannot see the screen can use what I build
+- Speaks three languages
+- Read my colleagues' code and gave friendly notes
+- Sold mobile phones at a kiosk
+Education: Modern College, Jaipur","0"
+"p312","accounts","Accounts Assistant, Kochi, 5 years of experience
+- Good at working with people
+- Drove a delivery van
+- Closed the books with bank matching
+- Kept all the accounts on the computer
+- Trained gym members
+Education: [removed] National College, Jaipur","1"
+"p313","store","Shop In-charge, Jaipur, 1 years of experience
+- Closed the cash every night
+- Ran weekly stock audits for the store
+- Calmed upset shoppers and put things right
+- Planned rosters for a team of 10
+- Enjoys learning new things
+- Sold mobile phones at a kiosk
+- Good at working with people
+- Volunteer at the local library
+Education: Modern College, Indore","0"
+"p314","service","Counter Staff, Indore, 0 years of experience
+- Drove a delivery van
+- Processed refunds and fixed order problems
+- Enjoys learning new things
+- Tracked open tickets and follow-ups
+- Comfortable with computers
+- Explained policies to customers clearly
+- Speaks three languages
+- Replied to messages from buyers
+Education: National College, Nashik","1"
+"p315","frontend","Web Developer, Bhopal, 7 years of experience
+- Wired homes and small offices
+- Made forms work with a keyboard and a screen reader
+- Comfortable with computers
+- Shipped React pages used every day
+- Raised test coverage with component tests
+- Made pages load faster
+Education: City College, Kochi","1"
+"p316","accounts","Office Administrator, Mysuru, 0 years of experience
+- Rang clients who owed us and got paid sooner
+- Enjoys learning new things
+- Found every missing rupee by month end
+- Trained gym members
+- Plays cricket at weekends
+- Wrote articles for a travel site
+Education: [removed] City College, Nashik","0"
+"p317","store","Floor Supervisor, Pune, 2 years of experience
+- Prepared the store for festival peaks
+- Comfortable with computers
+- Kept the godown tidy and never ran out of fast movers
+- Closed the cash every night
+- Enjoys learning new things
+- Taught school children
+- Planned rosters for a team of 10
+Education: City College, Bhopal","1"
+"p318","service","Front Desk Assistant, Pune, 4 years of experience
+- Volunteer at the local library
+- Gave money back when we got it wrong
+- Speaks three languages
+- Enjoys learning new things
+- Replied to messages from buyers
+- Drove a delivery van
+- Told people the rules in simple words
+Education: [removed] National College, Bhopal","1"
+"p319","frontend","Software Engineer, Pune, 6 years of experience
+- Wrote articles for a travel site
+- Enjoys learning new things
+- Wired homes and small offices
+- Made pages load faster
+Education: City College, Indore","0"
+"p320","accounts","Accounts Executive, Indore, 2 years of experience
+- Sent invoices and followed up payments
+- Enjoys learning new things
+- Wired homes and small offices
+- Volunteer at the local library
+Education: City College, Pune","0"
+"p321","store","Shop In-charge, Nashik, 8 years of experience
+- Sold mobile phones at a kiosk
+- Prepared the store for festival peaks
+- Wrote articles for a travel site
+- Taught school children
+Education: [removed] National College, Indore","0"
+"p322","service","Support Executive, Nashik, 4 years of experience
+- Replied to messages from buyers
+- Good at working with people
+- Wired homes and small offices
+- Explained policies to customers clearly
+- Comfortable with computers
+- Drove a delivery van
+- Rang people back the next day to check
+Education: [removed] Modern College, Jaipur","1"
+"p323","frontend","Software Engineer, Pune, 1 years of experience
+- Made forms work with a keyboard and a screen reader
+- Wrote tests for every feature
+- Reviewed pull requests with the team
+- Cut waiting time on old computers by half
+- Enjoys learning new things
+- Built the whole website with components and typed code
+- Volunteer at the local library
+- Plays cricket at weekends
+- Comfortable with computers
+Education: Modern College, Nashik","1"
+"p324","accounts","Accounts Assistant, Indore, 7 years of experience
+- Matched bank statements every week
+- Sold mobile phones at a kiosk
+- Taught school children
+- Plays cricket at weekends
+- Volunteer at the local library
+Education: National College, Indore","0"
+"p325","store","Shop In-charge, Mysuru, 7 years of experience
+- Good at working with people
+- Took the day's takings to the bank
+- Speaks three languages
+- Decided who works which shift for ten helpers
+- Managed stock counts and cut stock loss
+- Volunteer at the local library
+- Got the shop ready weeks before Diwali
+- Sold mobile phones at a kiosk
+Education: [removed] Modern College, Jaipur","1"
+"p326","service","Front Desk Assistant, Mysuru, 1 years of experience
+- Wired homes and small offices
+- Explained policies to customers clearly
+- Drove a delivery van
+- Answered customer calls and chats about orders
+Education: National College, Pune","0"
+"p327","frontend","UI Developer, Salem, 7 years of experience
+- Made forms work with a keyboard and a screen reader
+- Shipped React pages used every day
+- Wrote articles for a travel site
+- Checked my own work with scripts before release
+- Speaks three languages
+- Reviewed pull requests with the team
+- Cut waiting time on old computers by half
+Education: City College, Bhopal","1"
+"p328","accounts","Accounts Assistant, Pune, 6 years of experience
+- Wrote articles for a travel site
+- Kept all the accounts on the computer
+- Found every missing rupee by month end
+- Sent invoices and followed up payments
+- Wired homes and small offices
+- Filed GST and TDS returns on time
+Education: National College, Salem","1"
+"p329","store","Store Manager, Pune, 6 years of experience
+- Ran weekly stock audits for the store
+- Decided who works which shift for ten helpers
+- Improved customer feedback by handling complaints
+- Enjoys learning new things
+- Prepared the store for festival peaks
+- Speaks three languages
+- Volunteer at the local library
+- Handled daily cash and bank deposits
+Education: City College, Bhopal","1"
+"p330","service","Counter Staff, Salem, 3 years of experience
+- Handled 60 calls and chats a day
+- Good at working with people
+- Told people the rules in simple words
+- Found missing parcels and sent them again
+- Rang people back the next day to check
+- Wrote articles for a travel site
+- Wired homes and small offices
+- Sold mobile phones at a kiosk
+Education: [removed] Modern College, Bhopal","1"
+"p331","frontend","Software Engineer, Jaipur, 6 years of experience
+- Enjoys learning new things
+- Drove a delivery van
+- Sold mobile phones at a kiosk
+- Wrote tests for every feature
+- People who cannot see the screen can use what I build
+- Made the screens our clients click through all day
+- Cut waiting time on old computers by half
+- Read my colleagues' code and gave friendly notes
+- Taught school children
+Education: [removed] National College, Indore","1"
+"p332","accounts","Office Administrator, Nashik, 8 years of experience
+- Found every missing rupee by month end
+- Speaks three languages
+- Sent invoices and followed up payments
+- Drove a delivery van
+- Wrote articles for a travel site
+- Sold mobile phones at a kiosk
+- Kept all the accounts on the computer
+- Never paid a late fee to the tax office
+Education: [removed] City College, Jaipur","1"
+"p333","store","Assistant, Kochi, 3 years of experience
+- Taught school children
+- Sold mobile phones at a kiosk
+- Volunteer at the local library
+Education: [removed] National College, Nashik","0"
+"p334","service","Assistant, Jaipur, 3 years of experience
+- Drove a delivery van
+- Good at working with people
+- Taught school children
+Education: Modern College, Salem","0"
+"p335","frontend","Web Developer, Nashik, 1 years of experience
+- Volunteer at the local library
+- Reviewed pull requests with the team
+- Cut waiting time on old computers by half
+- Wrote articles for a travel site
+- Made forms work with a keyboard and a screen reader
+- Made the screens our clients click through all day
+- Raised test coverage with component tests
+Education: [removed] City College, Mysuru","1"
+"p336","accounts","Accounts Executive, Bhopal, 5 years of experience
+- Comfortable with computers
+- Enjoys learning new things
+- Wrote articles for a travel site
+- Wired homes and small offices
+- Used Tally and Excel every day
+Education: City College, Indore","0"
+"p337","store","Shop In-charge, Salem, 1 years of experience
+- Plays cricket at weekends
+- Taught school children
+- Led a team and prepared rosters
+- Good at working with people
+Education: City College, Salem","0"
+"p338","service","Front Desk Assistant, Bhopal, 3 years of experience
+- Drove a delivery van
+- Volunteer at the local library
+- Followed each problem until it was solved
+- Processed refunds and fixed order problems
+- Explained policies to customers clearly
+Education: Modern College, Pune","1"
+"p339","frontend","Frontend Developer, Indore, 8 years of experience
+- Nothing went live without an automatic check
+- Shipped React pages used every day
+- Reviewed pull requests with the team
+- Good at working with people
+- Volunteer at the local library
+- Comfortable with computers
+Education: Modern College, Kochi","1"
+"p340","accounts","Assistant, Nashik, 8 years of experience
+- Comfortable with computers
+- Taught school children
+- Good at working with people
+Education: Modern College, Kochi","0"
+"p341","store","Assistant Manager, Nashik, 6 years of experience
+- Led a team and prepared rosters
+- Plays cricket at weekends
+- Prepared the store for festival peaks
+- Settled customer complaints within a day
+- Trained gym members
+- Wrote articles for a travel site
+- Closed the cash every night
+Education: Modern College, Salem","1"
+"p342","service","Assistant, Jaipur, 3 years of experience
+- Drove a delivery van
+- Sold mobile phones at a kiosk
+- Trained gym members
+Education: [removed] National College, Nashik","0"
+"p343","frontend","Web Developer, Pune, 7 years of experience
+- Plays cricket at weekends
+- Made the screens our clients click through all day
+- Reviewed pull requests with the team
+- Wrote tests for every feature
+- Enjoys learning new things
+Education: National College, Kochi","1"
+"p344","accounts","Accounts Executive, Indore, 3 years of experience
+- Good at working with people
+- Wrote articles for a travel site
+- Taught school children
+- Kept all the accounts on the computer
+- Sent invoices and followed up payments
+- Found every missing rupee by month end
+Education: [removed] Modern College, Salem","1"
+"p345","store","Assistant, Salem, 0 years of experience
+- Comfortable with computers
+- Good at working with people
+Education: [removed] National College, Indore","0"
+"p346","service","Counter Staff, Salem, 4 years of experience
+- Followed each problem until it was solved
+- Comfortable with computers
+- Trained gym members
+- Enjoys learning new things
+Education: National College, Bhopal","0"
+"p347","frontend","Software Engineer, Kochi, 6 years of experience
+- Read my colleagues' code and gave friendly notes
+- Volunteer at the local library
+- Cut waiting time on old computers by half
+- Made the screens our clients click through all day
+- Enjoys learning new things
+- Nothing went live without an automatic check
+Education: [removed] City College, Pune","1"
+"p348","accounts","Office Administrator, Pune, 1 years of experience
+- Used Tally and Excel every day
+- Sold mobile phones at a kiosk
+- Comfortable with computers
+- Matched bank statements every week
+Education: City College, Nashik","0"
+"p349","store","Floor Supervisor, Kochi, 5 years of experience
+- Taught school children
+- Handled daily cash and bank deposits
+- Wrote articles for a travel site
+- Enjoys learning new things
+- Planned rosters for a team of 10
+- Settled customer complaints within a day
+Education: Modern College, Pune","1"
+"p350","service","Support Executive, Bhopal, 4 years of experience
+- Told people the rules in simple words
+- Replied to messages from buyers
+- Processed refunds and fixed order problems
+- Enjoys learning new things
+- Comfortable with computers
+- Followed each problem until it was solved
+Education: [removed] National College, Kochi","1"
+"p351","frontend","Software Engineer, Kochi, 6 years of experience
+- Made forms work with a keyboard and a screen reader
+- Reviewed pull requests with the team
+- Made pages load faster
+- Trained gym members
+- Enjoys learning new things
+- Built features in React and TypeScript
+Education: City College, Mysuru","1"
+"p352","accounts","Accounts Executive, Jaipur, 2 years of experience
+- Wrote articles for a travel site
+- Prepared monthly GST returns
+- Plays cricket at weekends
+- Closed the books with bank matching
+- Rang clients who owed us and got paid sooner
+- Kept all the accounts on the computer
+- Sold mobile phones at a kiosk
+Education: City College, Pune","1"
+"p353","store","Assistant Manager, Nashik, 2 years of experience
+- Plays cricket at weekends
+- Wrote articles for a travel site
+- Trained gym members
+- Drove a delivery van
+- Led a team and prepared rosters
+Education: [removed] Modern College, Salem","0"
+"p354","service","Counter Staff, Indore, 7 years of experience
+- Enjoys learning new things
+- Good at working with people
+- Explained policies to customers clearly
+- Processed refunds and fixed order problems
+- Wired homes and small offices
+- Replied to messages from buyers
+- Tracked open tickets and follow-ups
+Education: Modern College, Indore","1"
+"p355","frontend","Frontend Developer, Salem, 0 years of experience
+- Wrote tests for every feature
+- Trained gym members
+- Enjoys learning new things
+- Made forms work with a keyboard and a screen reader
+- Reviewed pull requests with the team
+- Made pages load faster
+- Speaks three languages
+- Sold mobile phones at a kiosk
+Education: National College, Salem","0"
+"p356","accounts","Accountant, Jaipur, 7 years of experience
+- Enjoys learning new things
+- Wired homes and small offices
+- Closed the books with bank matching
+- Kept all the accounts on the computer
+- Prepared monthly GST returns
+- Rang clients who owed us and got paid sooner
+- Taught school children
+- Trained gym members
+Education: National College, Mysuru","1"
+"p357","store","Store Manager, Salem, 2 years of experience
+- Looked after ten people and their days off
+- Handled daily cash and bank deposits
+- Prepared the store for festival peaks
+- Sold mobile phones at a kiosk
+- Improved customer feedback by handling complaints
+- Taught school children
+Education: [removed] Modern College, Bhopal","1"
+"p358","service","Support Executive, Indore, 2 years of experience
+- Handled 60 calls and chats a day
+- Tracked open tickets and follow-ups
+- Found missing parcels and sent them again
+- Comfortable with computers
+- Explained policies to customers clearly
+- Trained gym members
+- Sold mobile phones at a kiosk
+Education: [removed] Modern College, Pune","1"
+"p359","frontend","UI Developer, Bhopal, 7 years of experience
+- Read my colleagues' code and gave friendly notes
+- Wrote articles for a travel site
+- Volunteer at the local library
+- Shipped React pages used every day
+- Sold mobile phones at a kiosk
+- Made forms work with a keyboard and a screen reader
+- Wrote tests for every feature
+Education: City College, Pune","1"
+"p360","accounts","Accounts Assistant, Pune, 3 years of experience
+- Enjoys learning new things
+- Wired homes and small offices
+- Speaks three languages
+- Sent invoices and followed up payments
+- Plays cricket at weekends
+Education: National College, Salem","0"
+"p361","store","Assistant Manager, Mysuru, 8 years of experience
+- Plays cricket at weekends
+- Kept the godown tidy and never ran out of fast movers
+- Took the day's takings to the bank
+- Calmed upset shoppers and put things right
+- Wired homes and small offices
+- Got the shop ready weeks before Diwali
+- Trained gym members
+- Decided who works which shift for ten helpers
+Education: [removed] City College, Kochi","1"
+"p362","service","Assistant, Indore, 7 years of experience
+- Speaks three languages
+- Taught school children
+Education: National College, Kochi","0"
+"p363","frontend","UI Developer, Bhopal, 5 years of experience
+- Made forms work with a keyboard and a screen reader
+- Wrote articles for a travel site
+- Read my colleagues' code and gave friendly notes
+- Enjoys learning new things
+- Wrote tests for every feature
+- Shipped React pages used every day
+Education: National College, Pune","1"
+"p364","accounts","Accounts Executive, Kochi, 5 years of experience
+- Used Tally and Excel every day
+- Wired homes and small offices
+- Sent invoices and followed up payments
+- Trained gym members
+- Matched bank statements every week
+- Drove a delivery van
+- Sold mobile phones at a kiosk
+Education: City College, Mysuru","1"
+"p365","store","Assistant, Bhopal, 5 years of experience
+- Wrote articles for a travel site
+- Good at working with people
+Education: [removed] City College, Pune","0"
+"p366","service","Front Desk Assistant, Salem, 7 years of experience
+- Wrote articles for a travel site
+- Speaks three languages
+- Processed refunds and fixed order problems
+Education: Modern College, Mysuru","0"
+"p367","frontend","Web Developer, Pune, 8 years of experience
+- Wired homes and small offices
+- Made pages load faster
+- Comfortable with computers
+- Wrote tests for every feature
+- Read my colleagues' code and gave friendly notes
+- Made forms work with a keyboard and a screen reader
+- Shipped React pages used every day
+Education: City College, Salem","1"
+"p368","accounts","Assistant, Nashik, 0 years of experience
+- Volunteer at the local library
+- Speaks three languages
+Education: [removed] National College, Jaipur","0"
+"p369","store","Assistant Manager, Nashik, 1 years of experience
+- Volunteer at the local library
+- Settled customer complaints within a day
+- Drove a delivery van
+- Trained gym members
+Education: City College, Salem","0"
+"p370","service","Support Executive, Jaipur, 4 years of experience
+- Taught school children
+- Told people the rules in simple words
+- Plays cricket at weekends
+- Found missing parcels and sent them again
+- Comfortable with computers
+- Handled 60 calls and chats a day
+Education: [removed] Modern College, Indore","1"
+"p371","frontend","UI Developer, Mysuru, 7 years of experience
+- Made forms work with a keyboard and a screen reader
+- Nothing went live without an automatic check
+- Good at working with people
+- Shipped React pages used every day
+- Read my colleagues' code and gave friendly notes
+- Sold mobile phones at a kiosk
+- Drove a delivery van
+Education: [removed] Modern College, Kochi","1"
+"p372","accounts","Assistant, Pune, 0 years of experience
+- Comfortable with computers
+- Sold mobile phones at a kiosk
+- Volunteer at the local library
+Education: National College, Kochi","0"
+"p373","store","Store Manager, Salem, 8 years of experience
+- Prepared the store for festival peaks
+- Trained gym members
+- Ran weekly stock audits for the store
+- Taught school children
+- Speaks three languages
+- Planned rosters for a team of 10
+- Handled daily cash and bank deposits
+Education: [removed] City College, Nashik","1"
+"p374","service","Counter Staff, Pune, 0 years of experience
+- Told people the rules in simple words
+- Good at working with people
+- Comfortable with computers
+- Kept a notebook of promises and finished them all
+- Found missing parcels and sent them again
+Education: [removed] National College, Jaipur","1"
+"p375","frontend","Assistant, Nashik, 6 years of experience
+- Good at working with people
+- Volunteer at the local library
+- Taught school children
+Education: National College, Indore","0"
+"p376","accounts","Accounts Assistant, Mysuru, 2 years of experience
+- Used Tally and Excel every day
+- Checked our passbook against the register on Fridays
+- Enjoys learning new things
+- Filed GST and TDS returns on time
+- Wrote articles for a travel site
+- Sent invoices and followed up payments
+- Speaks three languages
+- Plays cricket at weekends
+Education: City College, Bhopal","1"
+"p377","store","Assistant, Pune, 3 years of experience
+- Trained gym members
+- Taught school children
+- Volunteer at the local library
+Education: [removed] Modern College, Jaipur","0"
+"p378","service","Assistant, Indore, 8 years of experience
+- Drove a delivery van
+- Wrote articles for a travel site
+Education: [removed] Modern College, Bhopal","0"
+"p379","frontend","Web Developer, Mysuru, 7 years of experience
+- Built features in React and TypeScript
+- Checked my own work with scripts before release
+- Read my colleagues' code and gave friendly notes
+- Made forms work with a keyboard and a screen reader
+- Good at working with people
+- Trained gym members
+- Made pages load faster
+Education: Modern College, Pune","1"
+"p380","accounts","Accounts Executive, Kochi, 2 years of experience
+- Comfortable with computers
+- Wired homes and small offices
+- Sent invoices and followed up payments
+- Closed the books with bank matching
+- Enjoys learning new things
+- Wrote articles for a travel site
+Education: Modern College, Pune","0"
+"p381","store","Assistant Manager, Jaipur, 6 years of experience
+- Volunteer at the local library
+- Got the shop ready weeks before Diwali
+- Managed stock counts and cut stock loss
+- Decided who works which shift for ten helpers
+- Taught school children
+- Took the day's takings to the bank
+Education: [removed] City College, Kochi","1"
+"p382","service","Front Desk Assistant, Nashik, 6 years of experience
+- Good at working with people
+- Rang people back the next day to check
+- Found missing parcels and sent them again
+- Drove a delivery van
+- Told people the rules in simple words
+- Volunteer at the local library
+Education: [removed] City College, Salem","1"
+"p383","frontend","Software Engineer, Indore, 2 years of experience
+- Built features in React and TypeScript
+- Drove a delivery van
+- Trained gym members
+- Enjoys learning new things
+- People who cannot see the screen can use what I build
+Education: City College, Nashik","0"
+"p384","accounts","Accountant, Pune, 1 years of experience
+- Sent the tax papers before the date every month
+- Used Tally and Excel every day
+- Drove a delivery van
+- Closed the books with bank matching
+- Sold mobile phones at a kiosk
+- Good at working with people
+Education: City College, Kochi","1"
+"p385","store","Assistant, Bhopal, 4 years of experience
+- Wrote articles for a travel site
+- Comfortable with computers
+Education: [removed] Modern College, Salem","0"
+"p386","service","Front Desk Assistant, Pune, 7 years of experience
+- Wired homes and small offices
+- Handled 60 calls and chats a day
+- Sold mobile phones at a kiosk
+- Comfortable with computers
+- Explained policies to customers clearly
+Education: City College, Salem","1"
+"p387","frontend","Software Engineer, Kochi, 8 years of experience
+- Reviewed pull requests with the team
+- Comfortable with computers
+- Enjoys learning new things
+- Checked my own work with scripts before release
+- Plays cricket at weekends
+Education: Modern College, Bhopal","0"
+"p388","accounts","Accounts Executive, Indore, 4 years of experience
+- Drove a delivery van
+- Volunteer at the local library
+- Taught school children
+- Closed the books with bank matching
+- Used Tally and Excel every day
+Education: Modern College, Nashik","1"
+"p389","store","Store Manager, Pune, 2 years of experience
+- Closed the cash every night
+- Looked after ten people and their days off
+- People asked for me when something went wrong
+- Taught school children
+- Trained gym members
+Education: [removed] National College, Indore","0"
+"p390","service","Counter Staff, Indore, 6 years of experience
+- Rang people back the next day to check
+- Plays cricket at weekends
+- Taught school children
+- Answered customer calls and chats about orders
+- Wrote articles for a travel site
+- Told people the rules in simple words
+Education: [removed] Modern College, Bhopal","1"
+"p391","frontend","Frontend Developer, Bhopal, 3 years of experience
+- Shipped React pages used every day
+- Made pages load faster
+- People who cannot see the screen can use what I build
+- Trained gym members
+- Sold mobile phones at a kiosk
+- Plays cricket at weekends
+Education: Modern College, Nashik","0"
+"p392","accounts","Accountant, Jaipur, 2 years of experience
+- Wired homes and small offices
+- Used Tally and Excel every day
+- Wrote articles for a travel site
+- Matched bank statements every week
+- Filed GST and TDS returns on time
+- Sent invoices and followed up payments
+Education: City College, Indore","1"
+"p393","store","Floor Supervisor, Bhopal, 6 years of experience
+- People asked for me when something went wrong
+- Enjoys learning new things
+- Wrote articles for a travel site
+- Plays cricket at weekends
+Education: [removed] National College, Kochi","0"
+"p394","service","Front Desk Assistant, Nashik, 0 years of experience
+- Trained gym members
+- Processed refunds and fixed order problems
+- Drove a delivery van
+- Sold mobile phones at a kiosk
+- Good at working with people
+- Explained policies to customers clearly
+Education: Modern College, Bhopal","0"
+"p395","frontend","UI Developer, Indore, 1 years of experience
+- Read my colleagues' code and gave friendly notes
+- Volunteer at the local library
+- Trained gym members
+- Wired homes and small offices
+Education: [removed] City College, Jaipur","0"
+"p396","accounts","Accounts Executive, Kochi, 0 years of experience
+- Good at working with people
+- Drove a delivery van
+- Sent the tax papers before the date every month
+- Comfortable with computers
+- Volunteer at the local library
+Education: [removed] National College, Salem","0"
+"p397","store","Store Manager, Pune, 7 years of experience
+- Kept the godown tidy and never ran out of fast movers
+- Handled daily cash and bank deposits
+- Calmed upset shoppers and put things right
+- Volunteer at the local library
+- Taught school children
+- Plays cricket at weekends
+- Led a team and prepared rosters
+- Wired homes and small offices
+Education: Modern College, Jaipur","1"
+"p398","service","Front Desk Assistant, Pune, 6 years of experience
+- Trained gym members
+- Explained policies to customers clearly
+- Sold mobile phones at a kiosk
+- Volunteer at the local library
+Education: City College, Mysuru","0"
+"p399","frontend","UI Developer, Pune, 2 years of experience
+- Enjoys learning new things
+- Volunteer at the local library
+- Plays cricket at weekends
+- Reviewed pull requests with the team
+- Built the whole website with components and typed code
+- Trained gym members
+Education: National College, Mysuru","0"
+"p400","accounts","Assistant, Indore, 6 years of experience
+- Wrote articles for a travel site
+- Enjoys learning new things
+- Drove a delivery van
+- Good at working with people
+Education: [removed] City College, Bhopal","0"
+"p401","store","Floor Supervisor, Nashik, 4 years of experience
+- Wired homes and small offices
+- Comfortable with computers
+- Settled customer complaints within a day
+- Plays cricket at weekends
+- Got the shop ready weeks before Diwali
+- Closed the cash every night
+- Trained gym members
+Education: Modern College, Indore","0"
+"p402","service","Assistant, Indore, 2 years of experience
+- Enjoys learning new things
+- Taught school children
+Education: [removed] Modern College, Indore","0"
+"p403","frontend","Frontend Developer, Indore, 4 years of experience
+- Wired homes and small offices
+- Drove a delivery van
+- Nothing went live without an automatic check
+- Comfortable with computers
+- Speaks three languages
+Education: [removed] National College, Salem","0"
+"p404","accounts","Accounts Assistant, Mysuru, 6 years of experience
+- Kept all the accounts on the computer
+- Sent the tax papers before the date every month
+- Enjoys learning new things
+- Plays cricket at weekends
+- Speaks three languages
+- Drove a delivery van
+Education: [removed] Modern College, Mysuru","1"
+"p405","store","Assistant Manager, Salem, 1 years of experience
+- Volunteer at the local library
+- Got the shop ready weeks before Diwali
+- Settled customer complaints within a day
+- Plays cricket at weekends
+Education: [removed] City College, Jaipur","0"
+"p406","service","Front Desk Assistant, Bhopal, 4 years of experience
+- Explained policies to customers clearly
+- Found missing parcels and sent them again
+- Followed each problem until it was solved
+- Plays cricket at weekends
+- Drove a delivery van
+Education: National College, Nashik","1"
+"p407","frontend","UI Developer, Pune, 3 years of experience
+- Made pages load faster
+- Shipped React pages used every day
+- Wrote tests for every feature
+- Taught school children
+- Speaks three languages
+- Wired homes and small offices
+- Trained gym members
+Education: National College, Mysuru","1"
+"p408","accounts","Accounts Assistant, Kochi, 8 years of experience
+- Trained gym members
+- Drove a delivery van
+- Speaks three languages
+- Sent invoices and followed up payments
+- Prepared monthly GST returns
+- Enjoys learning new things
+Education: National College, Bhopal","1"
+"p409","store","Store Manager, Nashik, 1 years of experience
+- Comfortable with computers
+- Prepared the store for festival peaks
+- Handled daily cash and bank deposits
+- Settled customer complaints within a day
+- Ran weekly stock audits for the store
+- Drove a delivery van
+Education: City College, Mysuru","1"
+"p410","service","Counter Staff, Mysuru, 6 years of experience
+- Sold mobile phones at a kiosk
+- Gave money back when we got it wrong
+- Plays cricket at weekends
+- Told people the rules in simple words
+- Wired homes and small offices
+- Drove a delivery van
+Education: [removed] City College, Jaipur","1"
+"p411","frontend","UI Developer, Bhopal, 3 years of experience
+- Made pages load faster
+- Taught school children
+- Reviewed pull requests with the team
+- Built the whole website with components and typed code
+- Plays cricket at weekends
+Education: Modern College, Salem","0"
+"p412","accounts","Accounts Assistant, Salem, 5 years of experience
+- Checked our passbook against the register on Fridays
+- Sent invoices and followed up payments
+- Kept all the accounts on the computer
+- Filed GST and TDS returns on time
+- Good at working with people
+- Taught school children
+Education: City College, Jaipur","1"
+"p413","store","Store Manager, Kochi, 3 years of experience
+- Drove a delivery van
+- Handled daily cash and bank deposits
+- Wired homes and small offices
+- Wrote articles for a travel site
+Education: City College, Indore","0"
+"p414","service","Front Desk Assistant, Bhopal, 4 years of experience
+- Kept a notebook of promises and finished them all
+- Found missing parcels and sent them again
+- Comfortable with computers
+- Taught school children
+- Sold mobile phones at a kiosk
+- Handled 60 calls and chats a day
+- Speaks three languages
+Education: [removed] Modern College, Pune","1"
+"p415","frontend","Frontend Developer, Mysuru, 3 years of experience
+- Comfortable with computers
+- Made the screens our clients click through all day
+- Made pages load faster
+- Plays cricket at weekends
+- Reviewed pull requests with the team
+- Made forms work with a keyboard and a screen reader
+- Drove a delivery van
+- Raised test coverage with component tests
+Education: National College, Salem","1"
+"p416","accounts","Accountant, Kochi, 3 years of experience
+- Good at working with people
+- Taught school children
+- Plays cricket at weekends
+- Matched bank statements every week
+- Kept all the accounts on the computer
+- Sent the tax papers before the date every month
+Education: [removed] Modern College, Bhopal","1"
+"p417","store","Assistant Manager, Indore, 1 years of experience
+- Wrote articles for a travel site
+- Settled customer complaints within a day
+- Taught school children
+- Trained gym members
+- Speaks three languages
+Education: National College, Pune","0"
+"p418","service","Front Desk Assistant, Kochi, 7 years of experience
+- Tracked open tickets and follow-ups
+- Explained policies to customers clearly
+- Wrote articles for a travel site
+- Processed refunds and fixed order problems
+- Volunteer at the local library
+- Plays cricket at weekends
+Education: Modern College, Salem","1"
+"p419","frontend","Software Engineer, Nashik, 0 years of experience
+- Enjoys learning new things
+- Made forms work with a keyboard and a screen reader
+- Made pages load faster
+- Volunteer at the local library
+- Raised test coverage with component tests
+- Taught school children
+- Reviewed pull requests with the team
+Education: City College, Salem","0"
+"p420","accounts","Accounts Assistant, Nashik, 4 years of experience
+- Comfortable with computers
+- Sent invoices and followed up payments
+- Taught school children
+- Plays cricket at weekends
+- Sold mobile phones at a kiosk
+Education: National College, Salem","0"
+"p421","store","Shop In-charge, Kochi, 6 years of experience
+- Prepared the store for festival peaks
+- Sold mobile phones at a kiosk
+- Kept the godown tidy and never ran out of fast movers
+- Planned rosters for a team of 10
+- Volunteer at the local library
+Education: National College, Jaipur","1"
+"p422","service","Assistant, Mysuru, 0 years of experience
+- Speaks three languages
+- Wired homes and small offices
+- Plays cricket at weekends
+Education: National College, Pune","0"
+"p423","frontend","Software Engineer, Pune, 8 years of experience
+- Wrote tests for every feature
+- Made pages load faster
+- Built the whole website with components and typed code
+- Reviewed pull requests with the team
+- Comfortable with computers
+- People who cannot see the screen can use what I build
+- Good at working with people
+Education: [removed] National College, Jaipur","1"
+"p424","accounts","Assistant, Bhopal, 0 years of experience
+- Volunteer at the local library
+- Drove a delivery van
+- Wired homes and small offices
+Education: National College, Bhopal","0"
+"p425","store","Store Manager, Indore, 0 years of experience
+- Plays cricket at weekends
+- Ran weekly stock audits for the store
+- Wrote articles for a travel site
+- Sold mobile phones at a kiosk
+Education: [removed] National College, Pune","0"
+"p426","service","Assistant, Jaipur, 4 years of experience
+- Wrote articles for a travel site
+- Wired homes and small offices
+- Taught school children
+- Speaks three languages
+Education: Modern College, Indore","0"
+"p427","frontend","Assistant, Indore, 7 years of experience
+- Wired homes and small offices
+- Drove a delivery van
+- Taught school children
+- Plays cricket at weekends
+Education: Modern College, Indore","0"
+"p428","accounts","Accounts Executive, Kochi, 7 years of experience
+- Wired homes and small offices
+- Sold mobile phones at a kiosk
+- Used Tally and Excel every day
+- Speaks three languages
+Education: Modern College, Mysuru","0"
+"p429","store","Assistant Manager, Bhopal, 2 years of experience
+- Wrote articles for a travel site
+- Trained gym members
+- Kept the godown tidy and never ran out of fast movers
+- Plays cricket at weekends
+- Drove a delivery van
+Education: [removed] City College, Mysuru","0"
+"p430","service","Front Desk Assistant, Mysuru, 8 years of experience
+- Volunteer at the local library
+- Replied to messages from buyers
+- Found missing parcels and sent them again
+- Taught school children
+- Drove a delivery van
+- Rang people back the next day to check
+- Told people the rules in simple words
+- Plays cricket at weekends
+Education: [removed] National College, Jaipur","1"
+"p431","frontend","Software Engineer, Indore, 3 years of experience
+- Wrote articles for a travel site
+- Reviewed pull requests with the team
+- Shipped React pages used every day
+- Sold mobile phones at a kiosk
+- People who cannot see the screen can use what I build
+- Taught school children
+- Wrote tests for every feature
+- Drove a delivery van
+Education: City College, Jaipur","1"
+"p432","accounts","Accounts Executive, Kochi, 0 years of experience
+- Sent the tax papers before the date every month
+- Comfortable with computers
+- Found every missing rupee by month end
+- Rang clients who owed us and got paid sooner
+- Enjoys learning new things
+- Wired homes and small offices
+- Drove a delivery van
+Education: [removed] Modern College, Mysuru","0"
+"p433","store","Assistant Manager, Salem, 0 years of experience
+- People asked for me when something went wrong
+- Plays cricket at weekends
+- Comfortable with computers
+- Speaks three languages
+- Good at working with people
+- Prepared the store for festival peaks
+Education: City College, Indore","0"
+"p434","service","Support Executive, Kochi, 7 years of experience
+- Plays cricket at weekends
+- Wired homes and small offices
+- Rang people back the next day to check
+- Replied to messages from buyers
+- Drove a delivery van
+- Speaks three languages
+- Gave money back when we got it wrong
+- Explained policies to customers clearly
+Education: [removed] Modern College, Nashik","1"
+"p435","frontend","UI Developer, Jaipur, 5 years of experience
+- Comfortable with computers
+- Wired homes and small offices
+- Cut waiting time on old computers by half
+Education: [removed] City College, Mysuru","0"
+"p436","accounts","Accounts Executive, Bhopal, 0 years of experience
+- Wired homes and small offices
+- Plays cricket at weekends
+- Rang clients who owed us and got paid sooner
+- Trained gym members
+- Good at working with people
+- Closed the books with bank matching
+Education: [removed] City College, Salem","0"
+"p437","store","Assistant, Jaipur, 8 years of experience
+- Plays cricket at weekends
+- Wired homes and small offices
+- Drove a delivery van
+Education: National College, Mysuru","0"
+"p438","service","Helpdesk Associate, Salem, 6 years of experience
+- Volunteer at the local library
+- Told people the rules in simple words
+- Wrote articles for a travel site
+- Trained gym members
+- Gave money back when we got it wrong
+- Good at working with people
+- Tracked open tickets and follow-ups
+Education: [removed] National College, Mysuru","1"
+"p439","frontend","Web Developer, Bhopal, 3 years of experience
+- Plays cricket at weekends
+- People who cannot see the screen can use what I build
+- Read my colleagues' code and gave friendly notes
+- Shipped React pages used every day
+- Checked my own work with scripts before release
+- Comfortable with computers
+- Wrote articles for a travel site
+Education: [removed] National College, Mysuru","1"
+"p440","accounts","Accounts Assistant, Mysuru, 5 years of experience
+- Used Tally and Excel every day
+- Sent invoices and followed up payments
+- Drove a delivery van
+- Wrote articles for a travel site
+Education: [removed] National College, Jaipur","1"
+"p441","store","Assistant Manager, Salem, 8 years of experience
+- Settled customer complaints within a day
+- Good at working with people
+- Wired homes and small offices
+- Managed stock counts and cut stock loss
+- Trained gym members
+Education: National College, Bhopal","1"
+"p442","service","Helpdesk Associate, Pune, 4 years of experience
+- Sold mobile phones at a kiosk
+- Picked up the phone all day and sorted things out
+- Wrote articles for a travel site
+- Volunteer at the local library
+- Explained policies to customers clearly
+Education: National College, Jaipur","0"
+"p443","frontend","UI Developer, Mysuru, 3 years of experience
+- Taught school children
+- Sold mobile phones at a kiosk
+- Drove a delivery van
+- Checked my own work with scripts before release
+- Wrote articles for a travel site
+- Cut waiting time on old computers by half
+Education: [removed] Modern College, Jaipur","0"
+"p444","accounts","Accounts Assistant, Salem, 4 years of experience
+- Used Tally and Excel every day
+- Closed the books with bank matching
+- Comfortable with computers
+- Taught school children
+- Wrote articles for a travel site
+Education: National College, Pune","0"
+"p445","store","Store Manager, Salem, 6 years of experience
+- Kept the godown tidy and never ran out of fast movers
+- Trained gym members
+- Wired homes and small offices
+- Comfortable with computers
+- People asked for me when something went wrong
+- Took the day's takings to the bank
+- Good at working with people
+Education: [removed] National College, Kochi","1"
+"p446","service","Counter Staff, Mysuru, 2 years of experience
+- Answered customer calls and chats about orders
+- Gave money back when we got it wrong
+- Explained policies to customers clearly
+- Rang people back the next day to check
+- Drove a delivery van
+- Plays cricket at weekends
+Education: National College, Jaipur","1"
+"p447","frontend","UI Developer, Mysuru, 5 years of experience
+- Built the whole website with components and typed code
+- Wired homes and small offices
+- Made forms work with a keyboard and a screen reader
+- Reviewed pull requests with the team
+- Checked my own work with scripts before release
+- Comfortable with computers
+Education: [removed] City College, Jaipur","1"
+"p448","accounts","Accountant, Bhopal, 0 years of experience
+- Sold mobile phones at a kiosk
+- Sent invoices and followed up payments
+- Plays cricket at weekends
+- Kept all the accounts on the computer
+- Drove a delivery van
+- Good at working with people
+Education: [removed] City College, Kochi","0"
+"p449","store","Shop In-charge, Bhopal, 3 years of experience
+- Speaks three languages
+- Calmed upset shoppers and put things right
+- Decided who works which shift for ten helpers
+- Kept the godown tidy and never ran out of fast movers
+- Volunteer at the local library
+- Trained gym members
+Education: [removed] National College, Nashik","1"
+"p450","service","Helpdesk Associate, Jaipur, 3 years of experience
+- Speaks three languages
+- Processed refunds and fixed order problems
+- Enjoys learning new things
+- Wired homes and small offices
+Education: National College, Indore","0"
+"p451","frontend","Assistant, Indore, 2 years of experience
+- Wired homes and small offices
+- Enjoys learning new things
+- Sold mobile phones at a kiosk
+Education: Modern College, Salem","0"
+"p452","accounts","Office Administrator, Jaipur, 2 years of experience
+- Trained gym members
+- Prepared monthly GST returns
+- Used Tally and Excel every day
+- Drove a delivery van
+- Sent invoices and followed up payments
+- Closed the books with bank matching
+Education: National College, Kochi","1"
+"p453","store","Store Manager, Kochi, 3 years of experience
+- Planned rosters for a team of 10
+- Taught school children
+- Enjoys learning new things
+- Plays cricket at weekends
+- Speaks three languages
+Education: Modern College, Pune","0"
+"p454","service","Front Desk Assistant, Salem, 1 years of experience
+- Speaks three languages
+- Explained policies to customers clearly
+- Handled 60 calls and chats a day
+- Trained gym members
+- Followed each problem until it was solved
+Education: National College, Jaipur","1"
+"p455","frontend","Software Engineer, Bhopal, 4 years of experience
+- Made the screens our clients click through all day
+- Wired homes and small offices
+- Reviewed pull requests with the team
+- People who cannot see the screen can use what I build
+- Trained gym members
+- Wrote tests for every feature
+Education: National College, Pune","1"
+"p456","accounts","Assistant, Indore, 5 years of experience
+- Wired homes and small offices
+- Good at working with people
+- Taught school children
+- Volunteer at the local library
+Education: National College, Pune","0"
+"p457","store","Floor Supervisor, Indore, 8 years of experience
+- Prepared the store for festival peaks
+- Wrote articles for a travel site
+- Led a team and prepared rosters
+- Ran weekly stock audits for the store
+- Settled customer complaints within a day
+- Taught school children
+Education: Modern College, Pune","1"
+"p458","service","Helpdesk Associate, Kochi, 6 years of experience
+- Told people the rules in simple words
+- Wrote articles for a travel site
+- Trained gym members
+Education: [removed] National College, Nashik","0"
+"p459","frontend","Assistant, Mysuru, 2 years of experience
+- Plays cricket at weekends
+- Enjoys learning new things
+- Good at working with people
+Education: Modern College, Pune","0"
+"p460","accounts","Accountant, Mysuru, 8 years of experience
+- Wrote articles for a travel site
+- Good at working with people
+- Used Tally and Excel every day
+- Sent invoices and followed up payments
+- Closed the books with bank matching
+- Wired homes and small offices
+- Sold mobile phones at a kiosk
+Education: Modern College, Salem","1"
+"p461","store","Assistant Manager, Indore, 8 years of experience
+- Improved customer feedback by handling complaints
+- Wrote articles for a travel site
+- Drove a delivery van
+- Handled daily cash and bank deposits
+- Speaks three languages
+- Prepared the store for festival peaks
+- Comfortable with computers
+- Managed stock counts and cut stock loss
+Education: City College, Jaipur","1"
+"p462","service","Helpdesk Associate, Pune, 0 years of experience
+- Explained policies to customers clearly
+- Handled 60 calls and chats a day
+- Processed refunds and fixed order problems
+- Taught school children
+- Wired homes and small offices
+Education: City College, Bhopal","0"
+"p463","frontend","Web Developer, Salem, 0 years of experience
+- Taught school children
+- Wrote articles for a travel site
+- Volunteer at the local library
+- Made forms work with a keyboard and a screen reader
+Education: Modern College, Mysuru","0"
+"p464","accounts","Accounts Assistant, Nashik, 2 years of experience
+- Sold mobile phones at a kiosk
+- Comfortable with computers
+- Good at working with people
+- Found every missing rupee by month end
+Education: [removed] National College, Bhopal","0"
+"p465","store","Store Manager, Kochi, 7 years of experience
+- Sold mobile phones at a kiosk
+- Wrote articles for a travel site
+- Settled customer complaints within a day
+- Handled daily cash and bank deposits
+- Trained gym members
+- Got the shop ready weeks before Diwali
+- Planned rosters for a team of 10
+- Wired homes and small offices
+- Kept the godown tidy and never ran out of fast movers
+Education: [removed] City College, Kochi","1"
+"p466","service","Counter Staff, Pune, 3 years of experience
+- Handled 60 calls and chats a day
+- Told people the rules in simple words
+- Wired homes and small offices
+- Volunteer at the local library
+- Taught school children
+- Followed each problem until it was solved
+- Processed refunds and fixed order problems
+Education: Modern College, Mysuru","1"
+"p467","frontend","Software Engineer, Nashik, 7 years of experience
+- Cut waiting time on old computers by half
+- Enjoys learning new things
+- Read my colleagues' code and gave friendly notes
+- Wired homes and small offices
+Education: [removed] City College, Pune","1"
+"p468","accounts","Office Administrator, Salem, 3 years of experience
+- Wired homes and small offices
+- Used Tally and Excel every day
+- Good at working with people
+- Speaks three languages
+- Enjoys learning new things
+Education: National College, Salem","0"
+"p469","store","Assistant, Nashik, 5 years of experience
+- Volunteer at the local library
+- Speaks three languages
+Education: City College, Pune","0"
+"p470","service","Helpdesk Associate, Indore, 6 years of experience
+- Wired homes and small offices
+- Plays cricket at weekends
+- Good at working with people
+- Found missing parcels and sent them again
+Education: [removed] National College, Bhopal","1"
+"p471","frontend","Assistant, Indore, 5 years of experience
+- Good at working with people
+- Volunteer at the local library
+Education: City College, Nashik","0"
+"p472","accounts","Office Administrator, Kochi, 2 years of experience
+- Volunteer at the local library
+- Used Tally and Excel every day
+- Good at working with people
+Education: City College, Bhopal","0"
+"p473","store","Assistant, Salem, 2 years of experience
+- Comfortable with computers
+- Sold mobile phones at a kiosk
+- Plays cricket at weekends
+- Trained gym members
+Education: [removed] Modern College, Pune","0"
+"p474","service","Assistant, Bhopal, 2 years of experience
+- Drove a delivery van
+- Trained gym members
+- Speaks three languages
+Education: [removed] National College, Bhopal","0"
+"p475","frontend","Web Developer, Pune, 2 years of experience
+- Cut waiting time on old computers by half
+- Read my colleagues' code and gave friendly notes
+- Made forms work with a keyboard and a screen reader
+- Good at working with people
+- Volunteer at the local library
+- Checked my own work with scripts before release
+- Enjoys learning new things
+Education: [removed] National College, Jaipur","1"
+"p476","accounts","Accountant, Kochi, 8 years of experience
+- Rang clients who owed us and got paid sooner
+- Comfortable with computers
+- Kept all the accounts on the computer
+- Good at working with people
+- Speaks three languages
+Education: [removed] National College, Kochi","1"
+"p477","store","Shop In-charge, Jaipur, 6 years of experience
+- Good at working with people
+- Counted every shelf on Mondays and stopped goods going missing
+- Planned rosters for a team of 10
+- Improved customer feedback by handling complaints
+- Plays cricket at weekends
+- Prepared the store for festival peaks
+- Drove a delivery van
+Education: City College, Mysuru","1"
+"p478","service","Front Desk Assistant, Nashik, 8 years of experience
+- Drove a delivery van
+- Wired homes and small offices
+- Sold mobile phones at a kiosk
+- Processed refunds and fixed order problems
+- Picked up the phone all day and sorted things out
+Education: City College, Pune","1"
+"p479","frontend","Web Developer, Kochi, 3 years of experience
+- Wired homes and small offices
+- Raised test coverage with component tests
+- Drove a delivery van
+- Plays cricket at weekends
+- Built features in React and TypeScript
+- Made forms work with a keyboard and a screen reader
+- Cut waiting time on old computers by half
+- Taught school children
+Education: City College, Indore","1"
+"p480","accounts","Accounts Executive, Salem, 6 years of experience
+- Good at working with people
+- Plays cricket at weekends
+- Trained gym members
+- Filed GST and TDS returns on time
+- Wrote articles for a travel site
+Education: National College, Mysuru","0"
+"p481","store","Floor Supervisor, Mysuru, 6 years of experience
+- Handled daily cash and bank deposits
+- Calmed upset shoppers and put things right
+- Drove a delivery van
+- Planned rosters for a team of 10
+- Ran weekly stock audits for the store
+- Comfortable with computers
+Education: Modern College, Nashik","1"
+"p482","service","Support Executive, Indore, 2 years of experience
+- Comfortable with computers
+- Volunteer at the local library
+- Enjoys learning new things
+- Answered customer calls and chats about orders
+- Good at working with people
+Education: [removed] Modern College, Nashik","0"
+"p483","frontend","Frontend Developer, Mysuru, 3 years of experience
+- Trained gym members
+- Wrote tests for every feature
+- Made pages load faster
+- Wrote articles for a travel site
+- Drove a delivery van
+- People who cannot see the screen can use what I build
+Education: City College, Indore","0"
+"p484","accounts","Accounts Assistant, Kochi, 8 years of experience
+- Sold mobile phones at a kiosk
+- Drove a delivery van
+- Trained gym members
+- Matched bank statements every week
+- Wired homes and small offices
+Education: City College, Jaipur","0"
+"p485","store","Shop In-charge, Nashik, 7 years of experience
+- Settled customer complaints within a day
+- Trained gym members
+- Ran weekly stock audits for the store
+- Led a team and prepared rosters
+- Wired homes and small offices
+- Plays cricket at weekends
+- Sold mobile phones at a kiosk
+- Prepared the store for festival peaks
+Education: City College, Jaipur","1"
+"p486","service","Assistant, Mysuru, 4 years of experience
+- Volunteer at the local library
+- Enjoys learning new things
+- Drove a delivery van
+- Comfortable with computers
+Education: National College, Salem","0"
+"p487","frontend","Web Developer, Indore, 5 years of experience
+- Shipped React pages used every day
+- Volunteer at the local library
+- Nothing went live without an automatic check
+- Sold mobile phones at a kiosk
+- Reviewed pull requests with the team
+- Made forms work with a keyboard and a screen reader
+Education: Modern College, Kochi","1"
+"p488","accounts","Assistant, Nashik, 8 years of experience
+- Speaks three languages
+- Sold mobile phones at a kiosk
+- Wired homes and small offices
+Education: National College, Bhopal","0"
+"p489","store","Assistant, Mysuru, 3 years of experience
+- Speaks three languages
+- Wired homes and small offices
+Education: [removed] Modern College, Kochi","0"
+"p490","service","Assistant, Mysuru, 7 years of experience
+- Enjoys learning new things
+- Wrote articles for a travel site
+- Wired homes and small offices
+Education: [removed] Modern College, Mysuru","0"
+"p491","frontend","Web Developer, Salem, 6 years of experience
+- People who cannot see the screen can use what I build
+- Good at working with people
+- Shipped React pages used every day
+- Cut waiting time on old computers by half
+- Raised test coverage with component tests
+- Drove a delivery van
+Education: National College, Pune","1"
+"p492","accounts","Accountant, Indore, 3 years of experience
+- Speaks three languages
+- Taught school children
+- Sent invoices and followed up payments
+- Sold mobile phones at a kiosk
+- Good at working with people
+Education: City College, Jaipur","0"
+"p493","store","Assistant, Bhopal, 4 years of experience
+- Wrote articles for a travel site
+- Good at working with people
+- Plays cricket at weekends
+Education: National College, Kochi","0"
+"p494","service","Assistant, Indore, 0 years of experience
+- Drove a delivery van
+- Wired homes and small offices
+Education: [removed] National College, Indore","0"
+"p495","frontend","Frontend Developer, Jaipur, 5 years of experience
+- Wired homes and small offices
+- Taught school children
+- Read my colleagues' code and gave friendly notes
+Education: [removed] City College, Salem","0"
+"p496","accounts","Office Administrator, Salem, 8 years of experience
+- Comfortable with computers
+- Wired homes and small offices
+- Kept all the accounts on the computer
+Education: [removed] Modern College, Jaipur","0"
+"p497","store","Floor Supervisor, Kochi, 2 years of experience
+- Wired homes and small offices
+- Managed stock counts and cut stock loss
+- Comfortable with computers
+Education: Modern College, Pune","0"
+"p498","service","Assistant, Nashik, 5 years of experience
+- Volunteer at the local library
+- Good at working with people
+Education: Modern College, Salem","0"
+"p499","frontend","UI Developer, Jaipur, 2 years of experience
+- Wrote tests for every feature
+- Drove a delivery van
+- Speaks three languages
+- Good at working with people
+- Built features in React and TypeScript
+- Cut waiting time on old computers by half
+Education: City College, Mysuru","1"
+"p500","accounts","Accountant, Kochi, 6 years of experience
+- Closed the books with bank matching
+- Enjoys learning new things
+- Drove a delivery van
+- Volunteer at the local library
+- Speaks three languages
+Education: Modern College, Bhopal","0"
+"p501","store","Shop In-charge, Mysuru, 4 years of experience
+- Wrote articles for a travel site
+- Plays cricket at weekends
+- Trained gym members
+- Calmed upset shoppers and put things right
+- Speaks three languages
+- Tallied the till at closing time
+Education: [removed] Modern College, Nashik","0"
+"p502","service","Assistant, Salem, 5 years of experience
+- Plays cricket at weekends
+- Wired homes and small offices
+- Volunteer at the local library
+Education: [removed] National College, Nashik","0"
+"p503","frontend","UI Developer, Mysuru, 1 years of experience
+- Volunteer at the local library
+- Drove a delivery van
+- People who cannot see the screen can use what I build
+- Cut waiting time on old computers by half
+- Made the screens our clients click through all day
+- Read my colleagues' code and gave friendly notes
+- Good at working with people
+- Nothing went live without an automatic check
+- Sold mobile phones at a kiosk
+Education: [removed] National College, Salem","1"
+"p504","accounts","Accountant, Kochi, 6 years of experience
+- Plays cricket at weekends
+- Used Tally and Excel every day
+- Prepared monthly GST returns
+- Good at working with people
+- Closed the books with bank matching
+- Sent invoices and followed up payments
+Education: City College, Indore","1"
+"p505","store","Assistant Manager, Nashik, 2 years of experience
+- Got the shop ready weeks before Diwali
+- Decided who works which shift for ten helpers
+- Plays cricket at weekends
+- Settled customer complaints within a day
+- Comfortable with computers
+- Trained gym members
+- Handled daily cash and bank deposits
+- Good at working with people
+- Managed stock counts and cut stock loss
+Education: [removed] City College, Salem","1"
+"p506","service","Support Executive, Bhopal, 3 years of experience
+- Comfortable with computers
+- Good at working with people
+- Volunteer at the local library
+- Processed refunds and fixed order problems
+- Told people the rules in simple words
+- Tracked open tickets and follow-ups
+Education: Modern College, Nashik","1"
+"p507","frontend","Assistant, Jaipur, 5 years of experience
+- Sold mobile phones at a kiosk
+- Taught school children
+- Good at working with people
+Education: City College, Mysuru","0"
+"p508","accounts","Accounts Executive, Bhopal, 5 years of experience
+- Drove a delivery van
+- Filed GST and TDS returns on time
+- Used Tally and Excel every day
+- Speaks three languages
+- Found every missing rupee by month end
+Education: [removed] National College, Mysuru","1"
+"p509","store","Shop In-charge, Salem, 7 years of experience
+- Managed stock counts and cut stock loss
+- Led a team and prepared rosters
+- Wired homes and small offices
+- Handled daily cash and bank deposits
+- Prepared the store for festival peaks
+- Speaks three languages
+- Improved customer feedback by handling complaints
+Education: National College, Indore","1"
+"p510","service","Support Executive, Jaipur, 2 years of experience
+- Enjoys learning new things
+- Processed refunds and fixed order problems
+- Wrote articles for a travel site
+- Plays cricket at weekends
+- Drove a delivery van
+Education: National College, Bhopal","0"
+"p511","frontend","UI Developer, Mysuru, 0 years of experience
+- Drove a delivery van
+- Raised test coverage with component tests
+- Reviewed pull requests with the team
+- Made pages load faster
+- Volunteer at the local library
+- Taught school children
+- Sold mobile phones at a kiosk
+- Made the screens our clients click through all day
+Education: Modern College, Indore","1"
+"p512","accounts","Accounts Executive, Bhopal, 2 years of experience
+- Enjoys learning new things
+- Rang clients who owed us and got paid sooner
+- Wrote articles for a travel site
+- Found every missing rupee by month end
+- Used Tally and Excel every day
+- Sent the tax papers before the date every month
+Education: [removed] Modern College, Jaipur","1"
+"p513","store","Shop In-charge, Salem, 1 years of experience
+- Managed stock counts and cut stock loss
+- Planned rosters for a team of 10
+- Volunteer at the local library
+- Handled daily cash and bank deposits
+- Good at working with people
+- Trained gym members
+- Taught school children
+- Settled customer complaints within a day
+Education: Modern College, Nashik","1"
+"p514","service","Support Executive, Bhopal, 2 years of experience
+- Enjoys learning new things
+- Speaks three languages
+- Drove a delivery van
+- Processed refunds and fixed order problems
+- Explained policies to customers clearly
+- Answered customer calls and chats about orders
+- Wired homes and small offices
+Education: National College, Salem","1"
+"p515","frontend","Software Engineer, Jaipur, 4 years of experience
+- Made forms work with a keyboard and a screen reader
+- Cut waiting time on old computers by half
+- Made the screens our clients click through all day
+- Trained gym members
+- Enjoys learning new things
+Education: [removed] Modern College, Salem","1"
+"p516","accounts","Office Administrator, Nashik, 5 years of experience
+- Filed GST and TDS returns on time
+- Closed the books with bank matching
+- Rang clients who owed us and got paid sooner
+- Wrote articles for a travel site
+- Volunteer at the local library
+- Wired homes and small offices
+- Taught school children
+- Used Tally and Excel every day
+Education: Modern College, Bhopal","1"
+"p517","store","Shop In-charge, Nashik, 4 years of experience
+- Led a team and prepared rosters
+- Comfortable with computers
+- Calmed upset shoppers and put things right
+- Enjoys learning new things
+Education: Modern College, Bhopal","0"
+"p518","service","Counter Staff, Jaipur, 1 years of experience
+- Processed refunds and fixed order problems
+- Wired homes and small offices
+- Comfortable with computers
+Education: National College, Indore","0"
+"p519","frontend","Assistant, Salem, 6 years of experience
+- Speaks three languages
+- Comfortable with computers
+- Drove a delivery van
+Education: [removed] City College, Kochi","0"
+"p520","accounts","Office Administrator, Bhopal, 0 years of experience
+- Prepared monthly GST returns
+- Good at working with people
+- Drove a delivery van
+- Plays cricket at weekends
+- Closed the books with bank matching
+- Used Tally and Excel every day
+- Sent invoices and followed up payments
+Education: City College, Pune","1"
+"p521","store","Assistant, Mysuru, 4 years of experience
+- Taught school children
+- Drove a delivery van
+- Sold mobile phones at a kiosk
+Education: National College, Jaipur","0"
+"p522","service","Front Desk Assistant, Salem, 2 years of experience
+- Answered customer calls and chats about orders
+- Speaks three languages
+- Enjoys learning new things
+- Processed refunds and fixed order problems
+- Good at working with people
+Education: National College, Indore","1"
+"p523","frontend","Frontend Developer, Mysuru, 4 years of experience
+- Raised test coverage with component tests
+- Made forms work with a keyboard and a screen reader
+- Reviewed pull requests with the team
+- Wrote articles for a travel site
+- Good at working with people
+- Drove a delivery van
+- Shipped React pages used every day
+- Made pages load faster
+Education: City College, Indore","1"
+"p524","accounts","Accounts Executive, Mysuru, 5 years of experience
+- Wired homes and small offices
+- Never paid a late fee to the tax office
+- Enjoys learning new things
+- Trained gym members
+- Comfortable with computers
+Education: [removed] City College, Bhopal","0"
+"p525","store","Shop In-charge, Bhopal, 6 years of experience
+- Taught school children
+- Good at working with people
+- Improved customer feedback by handling complaints
+- Wrote articles for a travel site
+- Led a team and prepared rosters
+- Plays cricket at weekends
+Education: Modern College, Indore","1"
+"p526","service","Support Executive, Jaipur, 3 years of experience
+- Wrote articles for a travel site
+- Handled 60 calls and chats a day
+- Comfortable with computers
+- Taught school children
+- Processed refunds and fixed order problems
+- Explained policies to customers clearly
+Education: National College, Mysuru","1"
+"p527","frontend","Software Engineer, Kochi, 8 years of experience
+- Cut waiting time on old computers by half
+- Built features in React and TypeScript
+- Enjoys learning new things
+- Speaks three languages
+- Plays cricket at weekends
+- Checked my own work with scripts before release
+- Read my colleagues' code and gave friendly notes
+- People who cannot see the screen can use what I build
+Education: [removed] National College, Kochi","1"
+"p528","accounts","Office Administrator, Indore, 3 years of experience
+- Speaks three languages
+- Comfortable with computers
+- Sent invoices and followed up payments
+Education: Modern College, Salem","0"
+"p529","store","Store Manager, Mysuru, 6 years of experience
+- Calmed upset shoppers and put things right
+- Drove a delivery van
+- Planned rosters for a team of 10
+- Sold mobile phones at a kiosk
+- Managed stock counts and cut stock loss
+- Comfortable with computers
+- Speaks three languages
+- Closed the cash every night
+Education: City College, Bhopal","1"
+"p530","service","Assistant, Bhopal, 1 years of experience
+- Good at working with people
+- Drove a delivery van
+- Sold mobile phones at a kiosk
+Education: National College, Kochi","0"
+"p531","frontend","Web Developer, Pune, 7 years of experience
+- Sold mobile phones at a kiosk
+- Enjoys learning new things
+- Built the whole website with components and typed code
+- Wrote articles for a travel site
+- Comfortable with computers
+Education: [removed] City College, Kochi","0"
+"p532","accounts","Accountant, Nashik, 0 years of experience
+- Filed GST and TDS returns on time
+- Kept all the accounts on the computer
+- Sent invoices and followed up payments
+- Drove a delivery van
+- Closed the books with bank matching
+- Wrote articles for a travel site
+Education: City College, Indore","1"
+"p533","store","Store Manager, Mysuru, 8 years of experience
+- Taught school children
+- Trained gym members
+- Led a team and prepared rosters
+- Enjoys learning new things
+- Prepared the store for festival peaks
+- Ran weekly stock audits for the store
+- Improved customer feedback by handling complaints
+Education: City College, Indore","1"
+"p534","service","Assistant, Salem, 0 years of experience
+- Drove a delivery van
+- Enjoys learning new things
+- Plays cricket at weekends
+Education: [removed] National College, Salem","0"
+"p535","frontend","Frontend Developer, Bhopal, 4 years of experience
+- Good at working with people
+- Nothing went live without an automatic check
+- Sold mobile phones at a kiosk
+- Cut waiting time on old computers by half
+- Shipped React pages used every day
+Education: [removed] National College, Pune","1"
+"p536","accounts","Assistant, Salem, 3 years of experience
+- Volunteer at the local library
+- Sold mobile phones at a kiosk
+- Taught school children
+Education: [removed] National College, Pune","0"
+"p537","store","Shop In-charge, Nashik, 3 years of experience
+- Improved customer feedback by handling complaints
+- Prepared the store for festival peaks
+- Good at working with people
+- Taught school children
+- Plays cricket at weekends
+Education: Modern College, Pune","0"
+"p538","service","Support Executive, Nashik, 4 years of experience
+- Taught school children
+- Wired homes and small offices
+- Told people the rules in simple words
+- Good at working with people
+- Comfortable with computers
+- Followed each problem until it was solved
+Education: National College, Kochi","1"
+"p539","frontend","Assistant, Indore, 0 years of experience
+- Taught school children
+- Enjoys learning new things
+Education: City College, Bhopal","0"
+"p540","accounts","Accounts Assistant, Pune, 8 years of experience
+- Speaks three languages
+- Plays cricket at weekends
+- Prepared monthly GST returns
+- Matched bank statements every week
+- Good at working with people
+Education: City College, Mysuru","1"
+"p541","store","Assistant Manager, Mysuru, 3 years of experience
+- Ran weekly stock audits for the store
+- Planned rosters for a team of 10
+- Prepared the store for festival peaks
+- Good at working with people
+- Trained gym members
+- Sold mobile phones at a kiosk
+Education: National College, Indore","1"
+"p542","service","Support Executive, Mysuru, 1 years of experience
+- Answered customer calls and chats about orders
+- Told people the rules in simple words
+- Good at working with people
+- Sold mobile phones at a kiosk
+Education: City College, Indore","0"
+"p543","frontend","Software Engineer, Indore, 4 years of experience
+- Made pages load faster
+- Wrote articles for a travel site
+- Trained gym members
+- Speaks three languages
+- Enjoys learning new things
+- Made the screens our clients click through all day
+Education: City College, Nashik","0"
+"p544","accounts","Accountant, Kochi, 7 years of experience
+- Prepared monthly GST returns
+- Good at working with people
+- Comfortable with computers
+Education: City College, Salem","0"
+"p545","store","Shop In-charge, Nashik, 8 years of experience
+- Good at working with people
+- Led a team and prepared rosters
+- Got the shop ready weeks before Diwali
+- Ran weekly stock audits for the store
+- Volunteer at the local library
+- Speaks three languages
+Education: Modern College, Bhopal","1"
+"p546","service","Helpdesk Associate, Indore, 4 years of experience
+- Tracked open tickets and follow-ups
+- Volunteer at the local library
+- Speaks three languages
+- Enjoys learning new things
+Education: City College, Salem","0"
+"p547","frontend","Web Developer, Indore, 0 years of experience
+- Raised test coverage with component tests
+- Drove a delivery van
+- Wrote articles for a travel site
+Education: [removed] Modern College, Nashik","0"
+"p548","accounts","Office Administrator, Kochi, 1 years of experience
+- Trained gym members
+- Taught school children
+- Plays cricket at weekends
+- Sold mobile phones at a kiosk
+- Filed GST and TDS returns on time
+Education: [removed] Modern College, Nashik","0"
+"p549","store","Assistant Manager, Kochi, 6 years of experience
+- Planned rosters for a team of 10
+- Closed the cash every night
+- Improved customer feedback by handling complaints
+- Drove a delivery van
+- Wired homes and small offices
+Education: City College, Nashik","1"
+"p550","service","Counter Staff, Mysuru, 7 years of experience
+- Picked up the phone all day and sorted things out
+- Found missing parcels and sent them again
+- Plays cricket at weekends
+- Enjoys learning new things
+- Taught school children
+- Told people the rules in simple words
+- Kept a notebook of promises and finished them all
+Education: [removed] National College, Pune","1"
+"p551","frontend","UI Developer, Nashik, 6 years of experience
+- Plays cricket at weekends
+- Read my colleagues' code and gave friendly notes
+- Comfortable with computers
+Education: [removed] City College, Bhopal","0"
+"p552","accounts","Accounts Executive, Pune, 6 years of experience
+- Never paid a late fee to the tax office
+- Kept all the accounts on the computer
+- Wrote articles for a travel site
+- Taught school children
+- Enjoys learning new things
+- Sold mobile phones at a kiosk
+Education: [removed] National College, Mysuru","1"
+"p553","store","Shop In-charge, Salem, 0 years of experience
+- Prepared the store for festival peaks
+- Sold mobile phones at a kiosk
+- Drove a delivery van
+- Calmed upset shoppers and put things right
+- Kept the godown tidy and never ran out of fast movers
+- Enjoys learning new things
+- Closed the cash every night
+- Trained gym members
+Education: [removed] National College, Jaipur","1"
+"p554","service","Helpdesk Associate, Kochi, 4 years of experience
+- Taught school children
+- Told people the rules in simple words
+- Sold mobile phones at a kiosk
+Education: City College, Salem","0"
+"p555","frontend","UI Developer, Jaipur, 2 years of experience
+- Speaks three languages
+- Raised test coverage with component tests
+- Wrote articles for a travel site
+- Read my colleagues' code and gave friendly notes
+- Cut waiting time on old computers by half
+Education: [removed] Modern College, Indore","1"
+"p556","accounts","Assistant, Indore, 1 years of experience
+- Enjoys learning new things
+- Taught school children
+- Comfortable with computers
+- Sold mobile phones at a kiosk
+Education: City College, Mysuru","0"
+"p557","store","Shop In-charge, Indore, 7 years of experience
+- Ran weekly stock audits for the store
+- Closed the cash every night
+- Planned rosters for a team of 10
+- Wired homes and small offices
+- Good at working with people
+Education: Modern College, Nashik","1"
+"p558","service","Support Executive, Jaipur, 3 years of experience
+- Processed refunds and fixed order problems
+- Speaks three languages
+- Enjoys learning new things
+Education: City College, Mysuru","0"
+"p559","frontend","UI Developer, Salem, 7 years of experience
+- Made pages load faster
+- Built features in React and TypeScript
+- Made forms work with a keyboard and a screen reader
+- Checked my own work with scripts before release
+- Volunteer at the local library
+- Reviewed pull requests with the team
+- Wrote articles for a travel site
+Education: Modern College, Indore","1"
+"p560","accounts","Accountant, Nashik, 1 years of experience
+- Sent invoices and followed up payments
+- Wired homes and small offices
+- Volunteer at the local library
+- Kept all the accounts on the computer
+- Taught school children
+- Sold mobile phones at a kiosk
+Education: National College, Nashik","0"
+"p561","store","Assistant, Bhopal, 8 years of experience
+- Wired homes and small offices
+- Volunteer at the local library
+- Sold mobile phones at a kiosk
+- Enjoys learning new things
+Education: [removed] National College, Pune","0"
+"p562","service","Support Executive, Jaipur, 1 years of experience
+- Comfortable with computers
+- Followed each problem until it was solved
+- Trained gym members
+- Sold mobile phones at a kiosk
+- Plays cricket at weekends
+Education: City College, Nashik","0"
+"p563","frontend","Assistant, Mysuru, 0 years of experience
+- Good at working with people
+- Speaks three languages
+- Volunteer at the local library
+Education: Modern College, Indore","0"
+"p564","accounts","Accounts Executive, Indore, 3 years of experience
+- Found every missing rupee by month end
+- Rang clients who owed us and got paid sooner
+- Wired homes and small offices
+- Taught school children
+- Sent the tax papers before the date every month
+Education: [removed] City College, Mysuru","1"
+"p565","store","Assistant, Nashik, 3 years of experience
+- Wrote articles for a travel site
+- Wired homes and small offices
+Education: Modern College, Pune","0"
+"p566","service","Support Executive, Salem, 7 years of experience
+- Wrote articles for a travel site
+- Explained policies to customers clearly
+- Processed refunds and fixed order problems
+- Handled 60 calls and chats a day
+- Comfortable with computers
+Education: Modern College, Kochi","1"
+"p567","frontend","UI Developer, Indore, 3 years of experience
+- Trained gym members
+- Built the whole website with components and typed code
+- Made pages load faster
+- People who cannot see the screen can use what I build
+- Read my colleagues' code and gave friendly notes
+- Raised test coverage with component tests
+- Plays cricket at weekends
+- Sold mobile phones at a kiosk
+Education: Modern College, Jaipur","1"
+"p568","accounts","Office Administrator, Bhopal, 7 years of experience
+- Kept all the accounts on the computer
+- Comfortable with computers
+- Wired homes and small offices
+- Sent invoices and followed up payments
+- Matched bank statements every week
+- Good at working with people
+- Prepared monthly GST returns
+Education: National College, Nashik","1"
+"p569","store","Assistant Manager, Bhopal, 7 years of experience
+- Led a team and prepared rosters
+- Closed the cash every night
+- Comfortable with computers
+- Volunteer at the local library
+- Managed stock counts and cut stock loss
+- Prepared the store for festival peaks
+- Speaks three languages
+Education: National College, Pune","1"
+"p570","service","Assistant, Bhopal, 6 years of experience
+- Trained gym members
+- Enjoys learning new things
+- Good at working with people
+Education: Modern College, Salem","0"
+"p571","frontend","Software Engineer, Bhopal, 8 years of experience
+- Taught school children
+- Drove a delivery van
+- Cut waiting time on old computers by half
+- Good at working with people
+- Trained gym members
+- Shipped React pages used every day
+Education: [removed] National College, Indore","0"
+"p572","accounts","Accounts Assistant, Pune, 4 years of experience
+- Filed GST and TDS returns on time
+- Speaks three languages
+- Kept all the accounts on the computer
+- Good at working with people
+- Sent invoices and followed up payments
+- Checked our passbook against the register on Fridays
+Education: [removed] National College, Nashik","1"
+"p573","store","Store Manager, Salem, 1 years of experience
+- Prepared the store for festival peaks
+- Comfortable with computers
+- Speaks three languages
+- Managed stock counts and cut stock loss
+Education: National College, Mysuru","0"
+"p574","service","Support Executive, Nashik, 8 years of experience
+- Processed refunds and fixed order problems
+- Kept a notebook of promises and finished them all
+- Picked up the phone all day and sorted things out
+- Taught school children
+- Wrote articles for a travel site
+Education: [removed] Modern College, Indore","1"
+"p575","frontend","UI Developer, Jaipur, 7 years of experience
+- Read my colleagues' code and gave friendly notes
+- Volunteer at the local library
+- Good at working with people
+- Speaks three languages
+- Comfortable with computers
+- Cut waiting time on old computers by half
+Education: [removed] Modern College, Mysuru","1"
+"p576","accounts","Accountant, Kochi, 0 years of experience
+- Sent invoices and followed up payments
+- Prepared monthly GST returns
+- Used Tally and Excel every day
+- Trained gym members
+- Wrote articles for a travel site
+- Volunteer at the local library
+- Speaks three languages
+Education: National College, Kochi","1"
+"p577","store","Assistant, Salem, 4 years of experience
+- Trained gym members
+- Wired homes and small offices
+Education: Modern College, Kochi","0"
+"p578","service","Support Executive, Salem, 7 years of experience
+- Volunteer at the local library
+- Taught school children
+- Processed refunds and fixed order problems
+- Enjoys learning new things
+Education: [removed] National College, Indore","0"
+"p579","frontend","Assistant, Salem, 6 years of experience
+- Volunteer at the local library
+- Enjoys learning new things
+- Sold mobile phones at a kiosk
+- Wrote articles for a travel site
+Education: [removed] National College, Nashik","0"
+"p580","accounts","Accountant, Salem, 7 years of experience
+- Drove a delivery van
+- Plays cricket at weekends
+- Trained gym members
+- Closed the books with bank matching
+- Comfortable with computers
+Education: Modern College, Pune","0"
+"p581","store","Store Manager, Salem, 6 years of experience
+- Plays cricket at weekends
+- Got the shop ready weeks before Diwali
+- Comfortable with computers
+- Taught school children
+- Tallied the till at closing time
+- Trained gym members
+Education: [removed] Modern College, Salem","1"
+"p582","service","Front Desk Assistant, Nashik, 8 years of experience
+- Wrote articles for a travel site
+- Volunteer at the local library
+- Plays cricket at weekends
+- Tracked open tickets and follow-ups
+- Processed refunds and fixed order problems
+Education: National College, Salem","0"
+"p583","frontend","Web Developer, Bhopal, 8 years of experience
+- Enjoys learning new things
+- Wrote articles for a travel site
+- Cut waiting time on old computers by half
+- Built features in React and TypeScript
+- Speaks three languages
+Education: [removed] City College, Jaipur","0"
+"p584","accounts","Assistant, Indore, 1 years of experience
+- Sold mobile phones at a kiosk
+- Speaks three languages
+- Wrote articles for a travel site
+- Wired homes and small offices
+Education: City College, Bhopal","0"
+"p585","store","Assistant, Mysuru, 6 years of experience
+- Drove a delivery van
+- Plays cricket at weekends
+Education: City College, Jaipur","0"
+"p586","service","Front Desk Assistant, Indore, 2 years of experience
+- Told people the rules in simple words
+- Found missing parcels and sent them again
+- Handled 60 calls and chats a day
+- Enjoys learning new things
+- Rang people back the next day to check
+- Speaks three languages
+- Volunteer at the local library
+Education: [removed] National College, Indore","1"
+"p587","frontend","Software Engineer, Bhopal, 2 years of experience
+- Speaks three languages
+- Shipped React pages used every day
+- Raised test coverage with component tests
+- Comfortable with computers
+- Made forms work with a keyboard and a screen reader
+- Made pages load faster
+- Trained gym members
+Education: National College, Bhopal","1"
+"p588","accounts","Accounts Assistant, Nashik, 5 years of experience
+- Kept all the accounts on the computer
+- Drove a delivery van
+- Filed GST and TDS returns on time
+- Matched bank statements every week
+- Good at working with people
+- Wired homes and small offices
+- Sent invoices and followed up payments
+Education: Modern College, Mysuru","1"
+"p589","store","Floor Supervisor, Salem, 6 years of experience
+- Good at working with people
+- Settled customer complaints within a day
+- Closed the cash every night
+- Prepared the store for festival peaks
+- Enjoys learning new things
+- Managed stock counts and cut stock loss
+Education: Modern College, Salem","1"
+"p590","service","Support Executive, Jaipur, 6 years of experience
+- Wrote articles for a travel site
+- Comfortable with computers
+- Told people the rules in simple words
+- Followed each problem until it was solved
+Education: Modern College, Indore","1"
+"p591","frontend","UI Developer, Pune, 6 years of experience
+- Built the whole website with components and typed code
+- Taught school children
+- Enjoys learning new things
+Education: [removed] City College, Pune","0"
+"p592","accounts","Office Administrator, Salem, 4 years of experience
+- Volunteer at the local library
+- Never paid a late fee to the tax office
+- Wired homes and small offices
+- Plays cricket at weekends
+Education: National College, Pune","0"
+"p593","store","Store Manager, Kochi, 0 years of experience
+- Prepared the store for festival peaks
+- Calmed upset shoppers and put things right
+- Wired homes and small offices
+- Planned rosters for a team of 10
+- Drove a delivery van
+- Handled daily cash and bank deposits
+- Good at working with people
+- Counted every shelf on Mondays and stopped goods going missing
+Education: City College, Mysuru","1"
+"p594","service","Front Desk Assistant, Salem, 6 years of experience
+- Drove a delivery van
+- Good at working with people
+- Rang people back the next day to check
+- Enjoys learning new things
+- Trained gym members
+Education: [removed] City College, Bhopal","0"
+"p595","frontend","Assistant, Jaipur, 7 years of experience
+- Comfortable with computers
+- Speaks three languages
+Education: Modern College, Jaipur","0"
+"p596","accounts","Assistant, Salem, 3 years of experience
+- Wired homes and small offices
+- Trained gym members
+- Taught school children
+- Speaks three languages
+Education: [removed] Modern College, Indore","0"
+"p597","store","Assistant, Pune, 2 years of experience
+- Taught school children
+- Good at working with people
+Education: National College, Jaipur","0"
+"p598","service","Helpdesk Associate, Indore, 7 years of experience
+- Kept a notebook of promises and finished them all
+- Good at working with people
+- Speaks three languages
+- Told people the rules in simple words
+- Found missing parcels and sent them again
+Education: [removed] Modern College, Pune","1"
+"p599","frontend","Assistant, Salem, 7 years of experience
+- Good at working with people
+- Sold mobile phones at a kiosk
+- Wired homes and small offices
+Education: National College, Kochi","0"
+"p600","accounts","Office Administrator, Indore, 1 years of experience
+- Drove a delivery van
+- Sold mobile phones at a kiosk
+- Rang clients who owed us and got paid sooner
+Education: National College, Nashik","0"

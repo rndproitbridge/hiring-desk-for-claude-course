@@ -1,0 +1,82 @@
+@import "tailwindcss";
+
+/* Teal is the AI's colour, marigold is a person's. Anything marigold is waiting for, or was decided by, a human. See docs/design.md. */
+@theme {
+  --color-paper: #edf1ef;
+  --color-card: #ffffff;
+  --color-ink: #12282e;
+  --color-muted: #5b6d73;
+  --color-line: #d6dfdc;
+  --color-ai: #0e6670;
+  --color-ai-soft: #dcecec;
+  --color-human: #a8480b;
+  --color-human-bright: #e68a1e;
+  --color-human-soft: #fdebd3;
+  --color-good: #22683f;
+  --color-good-soft: #dff0e5;
+  --color-bad: #a62f27;
+  --color-bad-soft: #fae4e1;
+  --color-marker: #fff0a3;
+  --font-sans: var(--font-hanken), ui-sans-serif, system-ui, sans-serif;
+  --font-quote: var(--font-newsreader), Georgia, serif;
+  --animate-arrive: arrive 0.35s ease-out both;
+  @keyframes arrive {
+    from { opacity: 0; transform: translateY(-6px); }
+  }
+}
+
+@layer base {
+  body { @apply bg-paper text-ink; font-feature-settings: "ss01"; }
+  h1, h2, h3 { text-wrap: balance; }
+  h1 { @apply text-2xl font-semibold tracking-[-0.02em]; }
+  h2 { @apply text-base font-semibold tracking-[-0.01em]; }
+  p { text-wrap: pretty; }
+  :focus-visible { @apply outline-2 outline-offset-2 outline-ai; }
+  button:not(:disabled), [role="button"], summary { cursor: pointer; }
+  ::selection { background: var(--color-marker); }
+  @media (prefers-reduced-motion: reduce) {
+    *, ::before, ::after { animation-duration: 0.01ms !important; animation-delay: 0ms !important; transition-duration: 0.01ms !important; }
+  }
+}
+
+@layer components {
+  .card { @apply rounded-[10px] border border-line bg-card p-5; }
+  .panel { @apply rounded-[10px] border border-line bg-card; }
+  .field { @apply w-full rounded-lg border border-line bg-card px-3 py-2 text-sm shadow-[inset_0_1px_0_rgb(18_40_46/0.03)] transition-colors placeholder:text-muted/70 hover:border-ink/25 focus:border-ai focus:outline-none focus:ring-3 focus:ring-ai/15; }
+  .label { @apply block text-sm font-medium; }
+  .hint { @apply mt-1 block text-[0.8rem] font-normal text-muted; }
+  .btn { @apply inline-flex h-9 items-center justify-center gap-2 rounded-lg border border-transparent px-3.5 text-sm font-medium whitespace-nowrap transition-colors disabled:opacity-50; }
+  .btn-sm { @apply h-8 px-3 text-[0.8rem]; }
+  .btn-lg { @apply h-11 px-5 text-[0.95rem]; }
+  .btn-main { @apply bg-ink text-white hover:bg-ink/88; }
+  .btn-quiet { @apply border-line bg-card text-ink hover:border-ink/25 hover:bg-paper/60; }
+  .btn-human { @apply bg-human text-white hover:bg-human/90; }
+  .btn-ai { @apply bg-ai text-white hover:bg-ai/90; }
+  .btn-bad { @apply border-bad/35 bg-card text-bad hover:bg-bad-soft; }
+  .chip { @apply inline-flex items-center gap-1 rounded-md px-1.5 py-0.5 text-xs font-medium whitespace-nowrap; }
+  .link { @apply font-medium underline decoration-ink/25 underline-offset-[3px] hover:decoration-ink; }
+  /* Pill filters: the current one is ink */
+  .pill { @apply rounded-full border border-line bg-card px-3 py-1 text-sm text-muted transition-colors hover:text-ink; }
+  .pill[aria-current] { @apply border-ink bg-ink text-white; }
+  /* A section heading inside the canvas, with a hairline above it */
+  .section { @apply border-t border-line pt-6; }
+  /* Evidence looks like a line someone went over with a marker pen. */
+  .quote { @apply font-quote text-[1.05em] italic; background: linear-gradient(transparent 12%, var(--color-marker) 12% 88%, transparent 88%); box-decoration-break: clone; -webkit-box-decoration-break: clone; padding: 0 0.2em; }
+  .removed { @apply rounded-sm bg-ink px-1 font-sans text-[0.8em] text-white not-italic; }
+  /* The marigold stripes of a gate that is waiting for someone */
+  .gate-stripes { background: repeating-linear-gradient(-45deg, var(--color-human-soft) 0 8px, #fbdfbb 8px 16px); }
+}
+
+/* The landing page demo, played once: the Screener reads a CV, the card moves to Screened, then stops at Gate 1. */
+@layer components {
+  .demo-card { animation: demo-move 0.9s cubic-bezier(0.6, 0, 0.2, 1) 1.6s both; }
+  .demo-reading { animation: demo-out 0.3s ease 1.5s both; }
+  .demo-score { animation: demo-in 0.4s ease 2.5s both; }
+  .demo-gate { animation: demo-gate 0.5s ease 2.9s both; }
+  .demo-ask { animation: demo-pop 0.45s cubic-bezier(0.2, 0.9, 0.3, 1.2) 3.3s both; }
+  @keyframes demo-move { from { transform: translateX(0); } to { transform: translateX(calc(100% + 0.75rem)); } }
+  @keyframes demo-out { to { opacity: 0; visibility: hidden; } }
+  @keyframes demo-in { from { opacity: 0; transform: translateY(3px); } }
+  @keyframes demo-gate { from { background: var(--color-card); border-color: var(--color-line); color: var(--color-muted); } }
+  @keyframes demo-pop { from { opacity: 0; transform: translateY(8px) scale(0.97); } }
+}

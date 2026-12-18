@@ -1,0 +1,23 @@
+import { requireCandidate } from "@/lib/auth";
+import { userClient } from "@/lib/supabase/server";
+
+export const metadata = { title: "My interviews" };
+
+export default async function MyInterviewsPage() {
+  await requireCandidate();
+  const { data } = await (await userClient()).from("my_interviews").select("*").order("created_at", { ascending: false });
+  return (
+    <>
+      <h1 className="mb-5">My interviews</h1>
+      <ul className="divide-y divide-line rounded-lg border border-line bg-card">
+        {data?.map((i) => (
+          <li key={i.id} className="px-5 py-4">
+            <p className="font-medium">{i.full_name}</p>
+            <p className="text-sm text-muted">{i.title} at {i.company}, {i.status.replace("_", " ")}</p>
+            {i.first_question && <p className="mt-1 text-sm">{i.first_question}</p>}
+          </li>
+        ))}
+      </ul>
+    </>
+  );
+}
